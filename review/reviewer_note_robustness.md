@@ -102,7 +102,7 @@ At the level of single genes the support is weaker. In the raw counts, 9 of the 
 
 The figure describes the progenitor-to-synaptogenic axis, so I also tested the cells of that branch alone, pooled per mouse. The answer is the same: *Ftl1* is significant (adjusted p = 0.024) and none of the ten reduced genes is (*Nkain2* 0.14, *Ctnna2* 0.21, the rest 0.37 to 0.76). Within single states only *Ctnna2* reaches significance among them (homeostatic cells, 0.046). These tests compare expression level between genotypes; they do not test whether a gene's course along pseudotime differs, which cannot be done without the trajectory behind the figure.
 
-The supported statement is therefore at module level: a programme of neuron-contact genes has lower activity in KO astrocytes. For the nine genes the text names as reduced, the direction is consistent but none passes a mouse-level test on the lineage or on the branch.
+The supported statement is therefore at module level: a programme of neuron-contact genes has lower activity in KO astrocytes. Of the nine genes the text names as reduced, eight have a negative fold change on the synaptogenic branch (*Robo2* is positive, +0.20 log2, adjusted p = 0.48), and none passes a mouse-level test on the lineage or on the branch.
 
 Two points about the object need clarifying before the panels are final.
 
@@ -117,9 +117,13 @@ This matters for the argument of the paper. The manuscript already reports highe
 
 The two most significant genes in every lineage are *Gm8797* (about 20-fold higher in KO) and *AC149090.1* (about 3-fold). These are the two genes the configuration file removes before NMF. The Methods do not mention the exclusion or the reason.
 
-## Pseudotime follows sequencing depth
+## Pseudotime correlates with counts per cell, mostly because the states differ
 
-Pseudotime correlates with counts per cell at −0.57 in excitatory cells and −0.50 in interneurons, at −0.48 to −0.55 in the four interneuron refits, and at −0.39 to −0.48 along the astrocyte synaptogenic axis in its refits. Decipher is trained on raw counts with no depth or library term, so part of the ordering may reflect cell size or capture efficiency. This does not affect the mouse-level tests above, which use raw counts and no pseudotime. It does affect any statement about *when* along maturation a gene diverges.
+Pseudotime correlates with counts per cell at −0.57 in excitatory cells and −0.50 in interneurons, at −0.48 to −0.55 in the four interneuron refits, and at −0.39 to −0.48 along the astrocyte synaptogenic axis in its refits. Decipher's count model scales expected expression by each cell's library size, and the encoder that places cells receives log-transformed raw counts; the fit has no mouse covariate.
+
+The correlation is present within every mouse (−0.34 to −0.59 in excitatory cells, weakest in ko4; −0.44 to −0.59 in interneurons), so it does not come from differences between libraries. Within a state it is weak: −0.13 to −0.24 in the three interneuron states, and +0.25, −0.03 and −0.26 in excitatory migrating, postmitotic and progenitor cells. Progenitors carry about three times the counts of postmitotic neurons in both lineages (medians 6,193 against 1,967, and 6,782 against 2,326). The pooled correlation therefore mainly reflects earlier states having more counts per cell than later ones. The exception is the excitatory synaptogenic state (−0.56), which is also the seed-dependent one.
+
+This does not affect the mouse-level tests above, which use raw counts and no pseudotime. I did not decompose the correlation in the astrocyte refits.
 
 ## What to add, and where
 
@@ -139,12 +143,12 @@ Pseudotime correlates with counts per cell at −0.57 in excitatory cells and �
 3. The label-shuffling comparison (`*_selection_null.csv`).
 4. Decipher refit stability: state agreement, pseudotime correlation, gene-list overlap (`refit/*/summary.json`).
 5. Lineage and per-state pseudobulk DESeq2 tables (`deseq_*.csv`), with the figure genes flagged.
-6. Pseudotime against counts per cell, and the fraction of cells at the pseudotime maximum.
+6. Pseudotime against counts per cell, within mice and within states (`depth_pseudotime_within_groups.csv`), and the fraction of cells at the pseudotime maximum.
 7. State stability across clustering seeds and resolutions (`leiden_on_stored_graph.csv`, `leiden_resolution_sweep.csv`).
 
 **Methods**
 
-1. Cite Decipher correctly (Nazaret et al.; reference 47 is a different method of the same name) and give the package version, device and seed. State that it is trained on raw counts without a depth or library term.
+1. Cite Decipher correctly (Nazaret et al.; reference 47 is a different method of the same name) and give the package version, device and seed. State that its count model is scaled by each cell's library size and that no mouse covariate was used.
 2. Give the Leiden resolution, random seed and software versions (scanpy, leidenalg, igraph) per lineage. The text says 0.1 throughout; the configuration and the stored astrocyte object use 0.15. The seed matters: of five tried, only the recorded one gives the excitatory synaptogenic state.
 3. State the number of astrocyte states as it is in the object (four, plus microglia) and how the fourth was handled.
 4. State the module selection rule as it is implemented: largest absolute difference in mean activity, in either direction, with the module index then fixed.

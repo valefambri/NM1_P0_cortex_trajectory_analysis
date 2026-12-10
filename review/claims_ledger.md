@@ -98,6 +98,10 @@ Status key as above; **RL** = number taken from the robustness ledger row named,
 | 66 | Supp. Fig. S3j-l draws each replicate as a thin line, as a mean z-score of the top 12 genes; WT and KO overlap for much of the excitatory and astrocyte panels, and KO lies below WT over most of the interneuron panel | supplement legend (j–l) re-read; panel viewed 11 Dec | R legend; **P** for the overlap | Replicate-level curves exist in the supplement | Which values are plotted (no code for this panel in the repo) |
 | 67 | The repository has no code for the S3j-l curves; `plot_all_module_activities` draws a median and IQR per genotype | `src/nm1_trajectory/plotting.py` l. 87-160; repo search for "top 12"/z-score | R | The panel cannot be regenerated from the repo | — |
 | 68 | Supp. Fig. S3i shows three astrocyte states (Homeostatic, Cycling glia, Synaptogenic) | panel viewed 11 Dec | P | The figure matches the text's three clusters; the object has a fourth | — |
+| 69 | Decipher's count model scales expected expression by each cell's library size; the fit has no mouse covariate; `context_discrete_keys` is not exposed by `decipher_train` | RL G9 (installed source, scdecipher 0.1.3) | RL | Point 5's description of the model | Read in 0.1.3, not the pinned 0.1.2. Supersedes the "no depth or sample term" wording; row 7 above (encoder takes log1p raw counts) stands |
+| 70 | Depth–pseudotime correlation is present within every mouse (ExN −0.34 to −0.59; CIN −0.44 to −0.59), weak within states (CIN −0.13 to −0.24; ExN +0.25, −0.03, −0.26) except ExN Synaptogenic (−0.56); progenitors have about three times the median counts of postmitotic neurons (6,193/1,967 = 3.1; 6,782/2,326 = 2.9) | RL G13 | RL | The pooled correlation is mostly between states and not between libraries | Cause of the between-state difference |
+| 71 | Interneuron matched programme lower in KO in all four refits of the same six mice; not independent of the selection | RL C15 | RL | Robustness to the model fit | Independent confirmation |
+| 72 | Fig. 5: genotype effect on total distance p = 0.040; genotype-by-sex interaction p = 0.19; centre entries and centre distance genotype p = 0.11 and 0.45 | row 27 (Fig. 5 annotations) | R (earlier) | Insufficient evidence that the effect differs between sexes | That the sexes do not differ |
 
 ## Adversarial pass on the revision (11 December 2026)
 
@@ -115,4 +119,11 @@ Done as a separate step after the rewrite, checking each sentence of points 1–
 - "positive for every gene" → "never zero" for the imputed values, with the confirmation limited to the two neuronal lineages (row 62).
 - Kept as questions, not statements: littermate status and what Gm8797 and AC149090.1 mark (rows 15, 16, 59); that ko4 is KO3 ("appears to be", row 55).
 - Removed from the earlier version: every request for an analysis that is now done (fixed-mixture adjustment, per-state pseudobulk tests, stability across components and seeds, per-mouse tables for the other lineages), and the closing offer to run them.
+
+## Changes after a second external assessment (11 December 2026)
+
+- Point 5 rewritten. The statement that Decipher "has no depth or sample term" was wrong and is corrected (row 69). The request to refit with a mouse covariate is removed, because the public training call does not expose one. The within-mouse and within-state analysis was run and is reported (row 70); the heading now states its result.
+- Point 1: "its existence is not an independent finding; its direction is" replaced. The direction check used the same six mice as the selection, so it is described as a robustness result (row 71).
+- Point 8: "post hoc tests that the ANOVA does not license" removed; the point now rests on the interaction term alone, and the heading says what the data show (row 72).
+- Checked for wording stronger than the test: "so it does not come from differences between libraries" rests on the correlation being present within each of six mice; "mostly a difference between states" rests on the within-state values and the state medians; "mainly says that earlier states have more counts" is limited to these two lineages and the stored states.
 

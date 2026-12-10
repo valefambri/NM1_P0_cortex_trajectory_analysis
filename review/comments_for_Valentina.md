@@ -28,7 +28,7 @@ Figure 2 was where this was most exposed, so I ran the missing checks on your ob
 
 - Six of the 12 genes in Fig. 2h are significantly lower per mouse: *Lsamp*, *Foxp2*, *Ctnna2*, *Robo1*, *Dlg2* and *Kcnd2*. Across the module's 50 highest-loading genes the count is 27.
 - Three of the nine genes named in the text (l. 245-246) do not pass: *Dcc*, *Meis2* and *Satb2*. *Dcc* ranks first in Fig. 2h, but its per-mouse fold change is −0.05 log2 (p = 0.73) and only one KO mouse falls below the WT range. In this lineage the bar length in Fig. 2h is a poor guide to the size of the difference in the counts (rank correlation 0.33).
-- When the Decipher model is refitted, a module sharing 5 to 7 of the 12 genes is present each time, lower in KO and separating the mice, although the automatic selection then picks a different module. I identified it by its overlap with your genes, so its existence is not an independent finding; its direction is. The programme is the result; the exact list of 12 is not fixed.
+- When the Decipher model is refitted, a module sharing 5 to 7 of the 12 genes is present each time, although the automatic selection then picks a different module. I identified it by its overlap with your genes, and this matched programme remained lower in KO in all four refits of the same mice. That is a robustness result and not an independent one: the same six animals supplied the gene selection, the matching and the direction check. The programme is the result; the exact list of 12 is not fixed.
 - Interneuron progenitors make up 26.5%, 26.5% and 30.3% of the lineage in the KO mice against 15.7%, 17.1% and 22.6% in WT. This holds under every clustering I tried (four other random seeds and four refits of the model), all on the same cells and mice.
 
 **Do instead.**
@@ -91,19 +91,26 @@ This matters little for the lineage-wide score in point 2. It matters for anythi
 
 **Why it is better.** The astrocyte paragraph then rests on something that survives refitting, and is not exposed on nine individual genes.
 
-### 5. Pseudotime follows sequencing depth, so statements about timing need care
+### 5. Pseudotime correlates with counts per cell, mostly because the states differ
 
-**The issue.** Decipher receives raw counts and, as run here, has no depth or sample term; the Harmony integration is not used at this step. Pseudotime correlates with counts per cell at −0.57 in excitatory cells and −0.50 in interneurons, so part of the ordering may reflect cell size or capture efficiency. Library ko4, which appears to be your KO3, has the highest median depth in every lineage (1.7 to 2.5 times the others in excitatory cells). Microglia are included in every fit as a "negative control", but no reported result uses them.
+**The issue.** Pseudotime correlates with total counts per cell at −0.57 in excitatory cells and −0.50 in interneurons. A reviewer seeing that will ask whether sequencing depth, and not maturation, orders the cells. Decipher's count model scales expected expression by each cell's library size, but the fit has no mouse term, and library ko4, which appears to be your KO3, has the highest median depth in every lineage (1.7 to 2.5 times the others in excitatory cells). Microglia are included in every fit as a "negative control", but no reported result uses them.
 
-**What the check shows.** The per-mouse tests in points 1 and 2 use raw counts and no pseudotime, so they are not affected. The interneuron module survives removing any one mouse, including ko4. Without ko4 the excitatory gap is −0.25 log2 CPM, and −0.21 after fixing the state mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
+**What the check shows.** I looked at whether the relationship persists within mice and within annotated states.
+
+- It is present within every mouse (−0.34 to −0.59 in excitatory cells, −0.44 to −0.59 in interneurons), so it does not come from differences between libraries.
+- It is mostly a difference between states. In both lineages progenitors carry about three times the counts of postmitotic neurons, and within a state the correlation is weak: −0.13 to −0.24 in the three interneuron states, and +0.25, −0.03 and −0.26 in excitatory migrating, postmitotic and progenitor cells.
+- The exception is the excitatory synaptogenic state (−0.56), the same state that depends on the clustering seed (point 3).
+
+So the pooled correlation mainly says that earlier states have more counts per cell than later ones, in every animal. The per-mouse tests in points 1 and 2 use raw counts and no pseudotime, so they are not affected either way. The interneuron module survives removing any one mouse, including ko4. Without ko4 the excitatory gap is −0.25 log2 CPM, and −0.21 after fixing the state mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
 
 **Do instead.**
-- State in the Methods that Decipher was trained on raw counts without a depth or sample term, and show pseudotime against counts per cell in the supplement.
+- Describe the model accurately in the Methods: a count model scaled by each cell's library size, fitted without a mouse covariate.
+- Show the pseudotime-to-counts relationship within mice and within states in the supplement; the table is in `review/robustness_check/tables/depth_pseudotime_within_groups.csv`.
 - Mark KO3 in every per-mouse plot.
-- Phrase results as differences "along the inferred state order" and avoid statements about when in maturation a gene diverges. If you want a timing claim, refit with mouse as a context covariate (the package accepts `context_discrete_keys`) and show that the ordering holds.
+- Phrase results as differences "along the inferred state order", and avoid statements about timing inside the synaptogenic state.
 - Either use the microglia in an explicit control comparison or drop the "negative control" wording.
 
-**Why it is better.** It removes the simplest alternative explanation for a timing claim, and makes clear that the main result does not depend on it.
+**Why it is better.** It answers, with your own data, the first question a reviewer will ask on seeing pseudotime track counts per cell.
 
 ### 6. Are WT and KO animals littermates?
 
@@ -123,9 +130,9 @@ Separately, the notebook loads a fourth KO library (ko1, 14,605 cells) and drops
 
 **Why it is better.** If the MitoTracker effect holds per culture, it becomes much harder to dispute. If neurite length does not, the DIV3/DIV5 time course can carry the morphology claim instead.
 
-### 8. Figure 5: the male-specific claim is stronger than the ANOVA
+### 8. Figure 5: the data show a genotype effect on locomotion, not a male-specific one
 
-**The issue.** Total distance has a genotype main effect (p = 0.040) but no genotype-by-sex interaction (p = 0.19). Centre entries and centre distance have no genotype main effect (p = 0.11 and 0.45). The within-male p values come from post hoc tests that the ANOVA does not license.
+**The issue.** Total distance showed a genotype effect (p = 0.040). The genotype-by-sex interaction (p = 0.19) gives insufficient evidence that the effect differs between males and females. Centre entries and centre distance have no genotype main effect (p = 0.11 and 0.45).
 
 **Do instead.** Report "reduced locomotion in KO mice, numerically larger in males" and drop "the principal behavioural phenotype of male NM1 KO mice" (l. 438-439). If a second cohort or another locomotor measure exists, add it.
 

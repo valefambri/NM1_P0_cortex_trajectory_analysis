@@ -1,0 +1,67 @@
+scdecipher 0.1.3
+13 from torch.nn.functional import softmax, softplus
+101     def model(self, x, context=None):
+120             z_loc, z_scale = self.decoder_v_to_z(v, context=context)
+124             mu = self.decoder_z_to_x(z, context=context)
+125             mu = softmax(mu, dim=-1)
+126             library_size = x.sum(axis=-1, keepdim=True)
+130             logit = torch.log(library_size * mu + self._epsilon) - torch.log(
+134             x_dist = dist.NegativeBinomial(total_count=self.theta + self._epsilon, logits=logit)
+137     def guide(self, x, context=None):
+140             x = torch.log1p(x)
+142             z_loc, z_scale = self.encoder_x_to_z(x, context=context)
+148             v_loc, v_scale = self.encoder_zx_to_v(zx, context=context)
+178         x = torch.log1p(x)
+184     def impute_gene_expression_numpy(self, x):
+189         mu = softmax(mu, dim=-1)
+190         library_size = x.sum(axis=-1, keepdim=True)
+191         return (library_size * mu).detach().numpy()
+== decipher_train signature
+(adata: anndata._core.anndata.AnnData, decipher_config=DecipherConfig(dim_z=10, dim_v=2, layers_v_to_z=(64,), layers_z_to_x=(), beta=0.1, seed=0, learning_rate=0.005, val_frac=0.1, batch_size=64, n_epochs=1000, early_stopping_patience=10, dim_genes=None, n_cells=None, prior='normal', _initialized_from_adata=False), plot_every_k_epochs=-1, plot_kwargs=None, device='cpu')
+data.py 22 def get_dense_X(adata):
+data.py 29 def get_random_name(seed=None):
+data.py 40 def decipher_save_model(adata, model, overwrite=False):
+data.py 64 def decipher_load_model(adata):
+data.py 93 def make_data_loader_from_adata(adata, batch_size=64, context_discrete_keys=None, **kwargs):
+data.py 97     context_tensors = []
+data.py 98     if context_discrete_keys is None:
+data.py 99         context_discrete_keys = []
+data.py 101     for key in context_discrete_keys:
+data.py 104         context_tensors.append(encoded)
+data.py 106     if context_tensors:
+data.py 107         context = torch.cat(context_tensors, dim=-1)
+data.py 108         params.append(context)
+context in decipher_train source: False
+median counts per cell by state: {'Migrating': 2668.0, 'Postmitotic': 2326.0, 'Progenitor': 6782.0}
+median counts per cell by state: {'Migrating': 4864.0, 'Postmitotic': 1967.0, 'Progenitor': 6193.0, 'Synaptogenic': 5310.0}
+    lineage        level        group     n    rho
+interneuron    all cells          all  9802 -0.503
+interneuron within mouse          wt1  1597 -0.450
+interneuron within mouse          wt2  1855 -0.440
+interneuron within mouse          wt4  2226 -0.495
+interneuron within mouse          ko2  1168 -0.571
+interneuron within mouse          ko3  2104 -0.594
+interneuron within mouse          ko4   852 -0.509
+interneuron within state    Migrating  3562 -0.127
+interneuron within state  Postmitotic  4042 -0.224
+interneuron within state   Progenitor  2198 -0.239
+ excitatory    all cells          all 51783 -0.573
+ excitatory within mouse          wt1 10230 -0.572
+ excitatory within mouse          wt2  7494 -0.590
+ excitatory within mouse          wt4 11116 -0.564
+ excitatory within mouse          ko2  9907 -0.545
+ excitatory within mouse          ko3  7277 -0.577
+ excitatory within mouse          ko4  5759 -0.340
+ excitatory within state    Migrating 20148  0.253
+ excitatory within state  Postmitotic 26512 -0.027
+ excitatory within state   Progenitor  1353 -0.263
+ excitatory within state Synaptogenic  3770 -0.559
+                            min  median    max  count
+lineage     state                                    
+excitatory  Migrating     0.147   0.236  0.372      6
+            Postmitotic  -0.095  -0.025  0.074      6
+            Progenitor   -0.441  -0.264 -0.115      6
+            Synaptogenic -0.702  -0.591 -0.270      6
+interneuron Migrating    -0.272  -0.118  0.036      6
+            Postmitotic  -0.290  -0.208 -0.183      6
+            Progenitor   -0.359  -0.297 -0.274      6
