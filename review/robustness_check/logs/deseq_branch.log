@@ -1,0 +1,27 @@
+Synaptogenic : tested 12932 padj<0.05 179 down 5 up 174 
+Homeostatic : tested 13628 padj<0.05 341 down 36 up 305 
+                    branch   gene baseMean log2FoldChange   pvalue    padj
+1  Progenitor+Synaptogenic   Nrg1    13654         -0.111 4.44e-01 0.72700
+2  Progenitor+Synaptogenic Ctnna2     4091         -0.255 3.58e-02 0.20500
+3  Progenitor+Synaptogenic Zbtb20     7048         -0.158 3.65e-01 0.67500
+4  Progenitor+Synaptogenic  Cadm2     5546         -0.242 9.59e-02 0.36500
+5  Progenitor+Synaptogenic  Csmd1     4610         -0.172 3.86e-01 0.69000
+6  Progenitor+Synaptogenic  Nlgn1     4432         -0.106 4.97e-01 0.75800
+7  Progenitor+Synaptogenic  Grik2     2276         -0.124 3.83e-01 0.68700
+8  Progenitor+Synaptogenic Nkain2     2459         -0.317 1.91e-02 0.13900
+9  Progenitor+Synaptogenic  Robo2     1183          0.195 1.70e-01 0.48100
+10 Progenitor+Synaptogenic Adgrb3     6361         -0.109 4.09e-01 0.70400
+11 Progenitor+Synaptogenic    Mt1     5640          0.469 2.36e-01 0.55800
+12 Progenitor+Synaptogenic   Ftl1     6759          0.429 4.66e-04 0.02400
+13  Progenitor+Homeostatic   Nrg1    31041         -0.158 2.55e-01 0.60100
+14  Progenitor+Homeostatic Ctnna2     5312         -0.327 4.24e-03 0.06020
+15  Progenitor+Homeostatic Zbtb20    12103         -0.158 2.24e-01 0.56300
+16  Progenitor+Homeostatic  Cadm2     8202         -0.300 7.61e-03 0.08310
+17  Progenitor+Homeostatic  Csmd1    12280         -0.216 1.28e-01 0.43900
+18  Progenitor+Homeostatic  Nlgn1     6275         -0.248 5.94e-02 0.30100
+19  Progenitor+Homeostatic  Grik2     3384         -0.085 5.26e-01 0.80300
+20  Progenitor+Homeostatic Nkain2     7668         -0.253 3.57e-02 0.22400
+21  Progenitor+Homeostatic  Robo2     1575         -0.092 4.51e-01 0.75700
+22  Progenitor+Homeostatic Adgrb3     6774         -0.164 2.18e-01 0.55600
+23  Progenitor+Homeostatic    Mt1     8662          0.175 6.30e-01 0.85900
+24  Progenitor+Homeostatic   Ftl1     8433          0.451 6.95e-05 0.00581
