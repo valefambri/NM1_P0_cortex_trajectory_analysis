@@ -1,0 +1,6 @@
+binning,top12_overlap_fig
+equal-count (25 quantile bins),3
+equal-width bins=25 legacy=True,12
+equal-width bins=25 legacy=False,12
+equal-width bins=10 legacy=False,11
+equal-width bins=50 legacy=False,11

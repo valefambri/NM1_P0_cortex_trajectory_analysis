@@ -1,0 +1,168 @@
+{
+ "tag": "astrocyte_seed0",
+ "n_cells": 9981,
+ "train_seconds": 720.6400473117828,
+ "n_new_clusters": 5,
+ "n_ref_clusters": 5,
+ "ARI_vs_checkpoint": 0.7411823117501607,
+ "agreement_after_mapping": 0.8741609057208697,
+ "states_recovered": [
+  "Homeostatic",
+  "Microglia",
+  "Progenitor",
+  "Synaptogenic"
+ ],
+ "states_missing": [
+  "Stressed"
+ ],
+ "traj": {
+  "synaptogenic": {
+   "frac_at_max_time": 0.021243422334827518,
+   "spearman_depth_time": -0.39369846973831424,
+   "most_divergent_module": {
+    "module": 2,
+    "KO_minus_WT": -0.10310481488704681,
+    "rank_by_abs_diff": 1,
+    "mice_separated": true,
+    "top12": [
+     "Csmd1",
+     "Nrg1",
+     "Nkain2",
+     "Nlgn1",
+     "Grid2",
+     "Cadm2",
+     "Ctnna2",
+     "Il1rapl1",
+     "Rora",
+     "Opcml",
+     "Npas3",
+     "Gpc6"
+    ],
+    "top12_overlap_figure": 6,
+    "top50_overlap_figure": 7
+   },
+   "module_best_matching_figure": {
+    "module": 3,
+    "KO_minus_WT": -0.05250874161720276,
+    "rank_by_abs_diff": 3,
+    "mice_separated": false,
+    "top12": [
+     "Csmd1",
+     "Nrg1",
+     "Nkain2",
+     "Gabrb1",
+     "Adgrv1",
+     "Slc35f1",
+     "Nlgn1",
+     "Cadm2",
+     "Ctnna2",
+     "Gli3",
+     "Tnc",
+     "Rora"
+    ],
+    "top12_overlap_figure": 6,
+    "top50_overlap_figure": 8
+   },
+   "module_table": [
+    {
+     "module": "Module_2",
+     "mean_WT": 0.3366,
+     "mean_KO": 0.2335,
+     "KO_minus_WT": -0.1031,
+     "absolute_difference": 0.1031
+    },
+    {
+     "module": "Module_0",
+     "mean_WT": 0.2886,
+     "mean_KO": 0.3427,
+     "KO_minus_WT": 0.0541,
+     "absolute_difference": 0.0541
+    },
+    {
+     "module": "Module_3",
+     "mean_WT": 0.2717,
+     "mean_KO": 0.2192,
+     "KO_minus_WT": -0.0525,
+     "absolute_difference": 0.0525
+    },
+    {
+     "module": "Module_1",
+     "mean_WT": 0.2476,
+     "mean_KO": 0.2091,
+     "KO_minus_WT": -0.0385,
+     "absolute_difference": 0.0385
+    },
+    {
+     "module": "Module_4",
+     "mean_WT": 0.2279,
+     "mean_KO": 0.2254,
+     "KO_minus_WT": -0.0025,
+     "absolute_difference": 0.0025
+    }
+   ]
+  },
+  "homeostatic": {
+   "frac_at_max_time": 0.3023517814392339,
+   "spearman_depth_time": -0.3213977566962662,
+   "most_divergent_module": {
+    "module": 2,
+    "KO_minus_WT": -0.09722712635993958,
+    "rank_by_abs_diff": 1,
+    "mice_separated": true,
+    "top12": [
+     "Csmd1",
+     "Nkain2",
+     "Npas3",
+     "Gm29260",
+     "Ctnna2",
+     "Grid2",
+     "Adgrb3",
+     "Il1rapl1",
+     "Maml2",
+     "Opcml",
+     "Pde4d",
+     "Nrg3"
+    ],
+    "top12_overlap_figure": null,
+    "top50_overlap_figure": null
+   },
+   "module_table": [
+    {
+     "module": "Module_2",
+     "mean_WT": 0.2941,
+     "mean_KO": 0.1969,
+     "KO_minus_WT": -0.0972,
+     "absolute_difference": 0.0972
+    },
+    {
+     "module": "Module_4",
+     "mean_WT": 0.2045,
+     "mean_KO": 0.1478,
+     "KO_minus_WT": -0.0567,
+     "absolute_difference": 0.0567
+    },
+    {
+     "module": "Module_3",
+     "mean_WT": 0.1995,
+     "mean_KO": 0.2332,
+     "KO_minus_WT": 0.0337,
+     "absolute_difference": 0.0337
+    },
+    {
+     "module": "Module_0",
+     "mean_WT": 0.2963,
+     "mean_KO": 0.313,
+     "KO_minus_WT": 0.0168,
+     "absolute_difference": 0.0168
+    },
+    {
+     "module": "Module_1",
+     "mean_WT": 0.2032,
+     "mean_KO": 0.2119,
+     "KO_minus_WT": 0.0087,
+     "absolute_difference": 0.0087
+    }
+   ]
+  }
+ }
+}

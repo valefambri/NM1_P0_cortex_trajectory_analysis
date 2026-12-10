@@ -1,0 +1,15 @@
+"lineage","group","tested","padj05","padj10","down05","up05","frac_lfc_neg","fig_n","fig_lfc_neg","fig_p05","fig_padj10","fig_padj05","fig_median_lfc"
+"astrocyte","Homeostatic",12379,251,418,36,215,0.522,12,10,5,3,2,-0.191
+"astrocyte","lineage",14153,351,552,32,319,0.52,12,9,4,2,1,-0.182
+"astrocyte","Progenitor",12155,265,421,15,250,0.517,12,9,4,2,1,-0.168
+"astrocyte","Stressed",6900,10,16,3,7,0.503,12,6,1,0,0,-0.011
+"astrocyte","Synaptogenic",10997,152,267,8,144,0.524,12,10,3,2,2,-0.153
+"excitatory","lineage",16396,1110,1624,350,760,0.504,12,11,11,8,7,-0.303
+"excitatory","Migrating",14802,336,607,39,297,0.515,12,11,2,0,0,-0.164
+"excitatory","Postmitotic",14334,74,180,30,44,0.496,12,11,6,0,0,-0.231
+"excitatory","Progenitor",10293,2,2,0,2,0.519,12,9,0,0,0,-0.163
+"excitatory","Synaptogenic",11485,118,345,24,94,0.531,12,11,2,1,1,-0.21
+"interneuron","lineage",13119,676,1052,230,446,0.514,12,12,8,7,6,-0.43
+"interneuron","Migrating",10531,128,202,11,117,0.522,12,11,5,4,3,-0.407
+"interneuron","Postmitotic",10787,79,286,16,63,0.512,12,11,3,1,0,-0.203
+"interneuron","Progenitor",11127,162,262,27,135,0.516,12,9,5,3,2,-0.222

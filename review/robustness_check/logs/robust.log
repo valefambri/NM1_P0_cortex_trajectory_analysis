@@ -1,0 +1,257 @@
+
+==========================================================================================
+ interneuron
+{'setting': 'k=4', 'n_genes': 2000, 'match_module': 0, 'cosine': 0.863, 'top50_overlap': 30, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0614, 'match_mice_separated': True, 'match_top12_overlap_fig': 7, 'most_divergent_module': 0, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 7}
+{'setting': 'k=5', 'n_genes': 2000, 'match_module': 0, 'cosine': 0.864, 'top50_overlap': 30, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.061, 'match_mice_separated': True, 'match_top12_overlap_fig': 7, 'most_divergent_module': 0, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 7}
+{'setting': 'k=7', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 49, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0691, 'match_mice_separated': True, 'match_top12_overlap_fig': 11, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 11}
+{'setting': 'k=8', 'n_genes': 2000, 'match_module': 5, 'cosine': 0.972, 'top50_overlap': 43, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0547, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=9', 'n_genes': 2000, 'match_module': 8, 'cosine': 0.973, 'top50_overlap': 43, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0586, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 8, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=10', 'n_genes': 2000, 'match_module': 8, 'cosine': 0.972, 'top50_overlap': 43, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0552, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 8, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=11', 'n_genes': 2000, 'match_module': 8, 'cosine': 0.964, 'top50_overlap': 42, 'match_rank_by_divergence': 2, 'match_KO_minus_WT': -0.0468, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 5, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=12', 'n_genes': 2000, 'match_module': 8, 'cosine': 0.957, 'top50_overlap': 39, 'match_rank_by_divergence': 2, 'match_KO_minus_WT': -0.0502, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 4, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 1}
+{'setting': 'seed=0', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0685, 'match_mice_separated': True, 'match_top12_overlap_fig': 12, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=1', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0685, 'match_mice_separated': True, 'match_top12_overlap_fig': 12, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=2', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0685, 'match_mice_separated': True, 'match_top12_overlap_fig': 12, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=3', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0685, 'match_mice_separated': True, 'match_top12_overlap_fig': 12, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'init=nndsvda', 'n_genes': 2000, 'match_module': 0, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 3, 'match_KO_minus_WT': -0.0275, 'match_mice_separated': True, 'match_top12_overlap_fig': 12, 'most_divergent_module': 4, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 3}
+{'setting': 'hvg=1000', 'n_genes': 1000, 'match_module': 0, 'cosine': 0.773, 'top50_overlap': 15, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.046, 'match_mice_separated': True, 'match_top12_overlap_fig': 3, 'most_divergent_module': 0, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 3}
+{'setting': 'hvg=3000', 'n_genes': 3000, 'match_module': 0, 'cosine': 0.996, 'top50_overlap': 35, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': -0.0707, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 0, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+
+[R1-3] NMF stability
+        setting  n_genes  match_module  cosine  top50_overlap  match_rank_by_divergence  match_KO_minus_WT  match_mice_separated  match_top12_overlap_fig  most_divergent_module  most_divergent_is_match  procedure_top12_overlap_fig
+configured k=6     2000             5   1.000             50                         1            -0.0685                  True                       12                      5                     True                           12
+           k=4     2000             0   0.863             30                         1            -0.0614                  True                        7                      0                     True                            7
+           k=5     2000             0   0.864             30                         1            -0.0610                  True                        7                      0                     True                            7
+           k=7     2000             5   1.000             49                         1            -0.0691                  True                       11                      5                     True                           11
+           k=8     2000             5   0.972             43                         1            -0.0547                  True                       10                      5                     True                           10
+           k=9     2000             8   0.973             43                         1            -0.0586                  True                       10                      8                     True                           10
+          k=10     2000             8   0.972             43                         1            -0.0552                  True                       10                      8                     True                           10
+          k=11     2000             8   0.964             42                         2            -0.0468                  True                       10                      5                    False                           10
+          k=12     2000             8   0.957             39                         2            -0.0502                  True                       10                      4                    False                            1
+        seed=0     2000             5   1.000             50                         1            -0.0685                  True                       12                      5                     True                           12
+        seed=1     2000             5   1.000             50                         1            -0.0685                  True                       12                      5                     True                           12
+        seed=2     2000             5   1.000             50                         1            -0.0685                  True                       12                      5                     True                           12
+        seed=3     2000             5   1.000             50                         1            -0.0685                  True                       12                      5                     True                           12
+  init=nndsvda     2000             0   1.000             50                         3            -0.0275                  True                       12                      4                    False                            3
+      hvg=1000     1000             0   0.773             15                         1            -0.0460                  True                        3                      0                     True                            3
+      hvg=3000     3000             0   0.996             35                         1            -0.0707                  True                       10                      0                     True                           10
+
+[R4] leave-one-mouse-out
+ dropped  most_divergent_module  selected_module_rank  selected_KO_minus_WT  top12_overlap_fig(selected module)  top12_overlap_fig(procedure)
+    ko2                      5                     1               -0.0710                                  12                            12
+    ko3                      5                     1               -0.0764                                  10                            10
+    ko4                      5                     1               -0.0613                                   9                             9
+    wt1                      5                     1               -0.0638                                  11                            11
+    wt2                      5                     1               -0.0657                                  10                            10
+    wt4                      5                     1               -0.0771                                   9                             9
+
+[R5] binning
+                          binning  top12_overlap_fig
+  equal-count (25 quantile bins)                  8
+ equal-width bins=25 legacy=True                 12
+equal-width bins=25 legacy=False                 12
+equal-width bins=10 legacy=False                 11
+equal-width bins=50 legacy=False                 10
+
+[R6] direction of top-50 genes
+ {
+ "imputed_negative_top12": 12,
+ "imputed_negative_top30": 25,
+ "imputed_negative_top50": 41,
+ "observed_negative_top12": 12,
+ "observed_negative_top30": 28,
+ "observed_negative_top50": 47,
+ "spearman_imputed_vs_observed": 0.3257142857142857
+}
+
+[R7] manuscript module fixed: true split |gap|=0.524, abs activity diff=0.0685; rank of true split by |gap| among 10 distinct partitions: 1; by activity diff: 1
+     groupA                    mode  module  abs_activity_diff  observed_gap_top12  overlap_fig  abs_gap
+ko2,ko3,ko4 manuscript module fixed       5             0.0685              -0.524           12    0.524
+ko2,ko4,wt4 manuscript module fixed       5             0.0257              -0.311            3    0.311
+ko3,ko4,wt4 manuscript module fixed       5             0.0370              -0.242            7    0.242
+ko2,ko3,wt4 manuscript module fixed       5             0.0298              -0.229            6    0.229
+ko3,ko4,wt1 manuscript module fixed       5             0.0244              -0.215            8    0.215
+ko3,wt1,wt4 manuscript module fixed       5             0.0137               0.197            4    0.197
+ko2,wt1,wt4 manuscript module fixed       5             0.0248               0.174            6    0.174
+ko2,ko4,wt1 manuscript module fixed       5             0.0135              -0.109            6    0.109
+ko4,wt1,wt4 manuscript module fixed       5             0.0173               0.060            7    0.060
+ko2,ko3,wt1 manuscript module fixed       5             0.0168              -0.002            6    0.002
+
+[R7] procedure (module re-chosen): true split |gap|=0.524, abs activity diff=0.0685; rank of true split by |gap| among 10 distinct partitions: 1; by activity diff: 1
+     groupA                         mode  module  abs_activity_diff  observed_gap_top12  overlap_fig  abs_gap
+ko2,ko3,ko4 procedure (module re-chosen)       5             0.0685              -0.524           12    0.524
+ko2,ko4,wt4 procedure (module re-chosen)       2             0.0439              -0.422            2    0.422
+ko3,ko4,wt4 procedure (module re-chosen)       0             0.0415              -0.348            3    0.348
+ko2,wt2,wt4 procedure (module re-chosen)       5             0.0244               0.215            8    0.215
+ko3,wt1,wt4 procedure (module re-chosen)       2             0.0195               0.183            2    0.183
+ko2,ko3,wt1 procedure (module re-chosen)       1             0.0199              -0.148            0    0.148
+ko4,wt1,wt2 procedure (module re-chosen)       4             0.0427              -0.139            2    0.139
+ko3,wt2,wt4 procedure (module re-chosen)       2             0.0491               0.121            3    0.121
+ko3,ko4,wt2 procedure (module re-chosen)       2             0.0463               0.045            2    0.045
+ko2,ko3,wt2 procedure (module re-chosen)       2             0.0367              -0.006            1    0.006
+
+[R8] per-state, figure 12 genes
+       state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+  Migrating                  199           -0.531               False                 11                4                   0       12     0.006348
+Postmitotic                  395           -0.263                True                 11                3                   1       12     0.006348
+ Progenitor                  251           -0.335                True                 10                6                   4       12     0.038574
+per-state, module top-50 genes
+       state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+  Migrating                  199           -0.400                True                 43               12                   1       50 2.098677e-07
+Postmitotic                  395           -0.260                True                 43               18                   4       50 2.098677e-07
+ Progenitor                  251           -0.315                True                 41               19                   8       50 5.614100e-06
+done interneuron 348s
+
+==========================================================================================
+ excitatory
+{'setting': 'k=4', 'n_genes': 2000, 'match_module': 0, 'cosine': 0.662, 'top50_overlap': 17, 'match_rank_by_divergence': 2, 'match_KO_minus_WT': -0.0256, 'match_mice_separated': True, 'match_top12_overlap_fig': 5, 'most_divergent_module': 2, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 8}
+{'setting': 'k=5', 'n_genes': 2000, 'match_module': 0, 'cosine': 0.654, 'top50_overlap': 18, 'match_rank_by_divergence': 2, 'match_KO_minus_WT': -0.0249, 'match_mice_separated': True, 'match_top12_overlap_fig': 5, 'most_divergent_module': 2, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 8}
+{'setting': 'k=6', 'n_genes': 2000, 'match_module': 0, 'cosine': 0.635, 'top50_overlap': 17, 'match_rank_by_divergence': 2, 'match_KO_minus_WT': -0.0221, 'match_mice_separated': False, 'match_top12_overlap_fig': 6, 'most_divergent_module': 2, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 6}
+{'setting': 'k=7', 'n_genes': 2000, 'match_module': 6, 'cosine': 0.982, 'top50_overlap': 42, 'match_rank_by_divergence': 3, 'match_KO_minus_WT': 0.0234, 'match_mice_separated': False, 'match_top12_overlap_fig': 10, 'most_divergent_module': 0, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 5}
+{'setting': 'k=9', 'n_genes': 2000, 'match_module': 6, 'cosine': 0.989, 'top50_overlap': 45, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0357, 'match_mice_separated': True, 'match_top12_overlap_fig': 10, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=10', 'n_genes': 2000, 'match_module': 6, 'cosine': 0.989, 'top50_overlap': 44, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0356, 'match_mice_separated': False, 'match_top12_overlap_fig': 10, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=11', 'n_genes': 2000, 'match_module': 6, 'cosine': 0.985, 'top50_overlap': 43, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0397, 'match_mice_separated': False, 'match_top12_overlap_fig': 10, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'k=12', 'n_genes': 2000, 'match_module': 6, 'cosine': 0.98, 'top50_overlap': 40, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0373, 'match_mice_separated': False, 'match_top12_overlap_fig': 10, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 10}
+{'setting': 'seed=0', 'n_genes': 2000, 'match_module': 6, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0292, 'match_mice_separated': False, 'match_top12_overlap_fig': 12, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=1', 'n_genes': 2000, 'match_module': 6, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0292, 'match_mice_separated': False, 'match_top12_overlap_fig': 12, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=2', 'n_genes': 2000, 'match_module': 6, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0292, 'match_mice_separated': False, 'match_top12_overlap_fig': 12, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'seed=3', 'n_genes': 2000, 'match_module': 6, 'cosine': 1.0, 'top50_overlap': 50, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0292, 'match_mice_separated': False, 'match_top12_overlap_fig': 12, 'most_divergent_module': 6, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 12}
+{'setting': 'init=nndsvda', 'n_genes': 2000, 'match_module': 5, 'cosine': 1.0, 'top50_overlap': 49, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0491, 'match_mice_separated': False, 'match_top12_overlap_fig': 11, 'most_divergent_module': 5, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 11}
+{'setting': 'hvg=1000', 'n_genes': 1000, 'match_module': 7, 'cosine': 0.964, 'top50_overlap': 14, 'match_rank_by_divergence': 3, 'match_KO_minus_WT': 0.0197, 'match_mice_separated': True, 'match_top12_overlap_fig': 5, 'most_divergent_module': 0, 'most_divergent_is_match': False, 'procedure_top12_overlap_fig': 4}
+{'setting': 'hvg=3000', 'n_genes': 3000, 'match_module': 4, 'cosine': 0.996, 'top50_overlap': 18, 'match_rank_by_divergence': 1, 'match_KO_minus_WT': 0.0395, 'match_mice_separated': False, 'match_top12_overlap_fig': 5, 'most_divergent_module': 4, 'most_divergent_is_match': True, 'procedure_top12_overlap_fig': 5}
+
+[R1-3] NMF stability
+        setting  n_genes  match_module  cosine  top50_overlap  match_rank_by_divergence  match_KO_minus_WT  match_mice_separated  match_top12_overlap_fig  most_divergent_module  most_divergent_is_match  procedure_top12_overlap_fig
+configured k=8     2000             6   1.000             50                         1             0.0292                 False                       12                      6                     True                           12
+           k=4     2000             0   0.662             17                         2            -0.0256                  True                        5                      2                    False                            8
+           k=5     2000             0   0.654             18                         2            -0.0249                  True                        5                      2                    False                            8
+           k=6     2000             0   0.635             17                         2            -0.0221                 False                        6                      2                    False                            6
+           k=7     2000             6   0.982             42                         3             0.0234                 False                       10                      0                    False                            5
+           k=9     2000             6   0.989             45                         1             0.0357                  True                       10                      6                     True                           10
+          k=10     2000             6   0.989             44                         1             0.0356                 False                       10                      6                     True                           10
+          k=11     2000             6   0.985             43                         1             0.0397                 False                       10                      6                     True                           10
+          k=12     2000             6   0.980             40                         1             0.0373                 False                       10                      6                     True                           10
+        seed=0     2000             6   1.000             50                         1             0.0292                 False                       12                      6                     True                           12
+        seed=1     2000             6   1.000             50                         1             0.0292                 False                       12                      6                     True                           12
+        seed=2     2000             6   1.000             50                         1             0.0292                 False                       12                      6                     True                           12
+        seed=3     2000             6   1.000             50                         1             0.0292                 False                       12                      6                     True                           12
+  init=nndsvda     2000             5   1.000             49                         1             0.0491                 False                       11                      5                     True                           11
+      hvg=1000     1000             7   0.964             14                         3             0.0197                  True                        5                      0                    False                            4
+      hvg=3000     3000             4   0.996             18                         1             0.0395                 False                        5                      4                     True                            5
+
+[R4] leave-one-mouse-out
+ dropped  most_divergent_module  selected_module_rank  selected_KO_minus_WT  top12_overlap_fig(selected module)  top12_overlap_fig(procedure)
+    ko2                      0                     4                0.0230                                  10                             6
+    ko3                      6                     1                0.0379                                  10                            10
+    ko4                      6                     1                0.0260                                  11                            11
+    wt1                      0                     3                0.0205                                   8                             5
+    wt2                      4                     2                0.0286                                  11                             7
+    wt4                      6                     1                0.0391                                  11                            11
+
+[R5] binning
+                          binning  top12_overlap_fig
+  equal-count (25 quantile bins)                  3
+ equal-width bins=25 legacy=True                 12
+equal-width bins=25 legacy=False                 12
+equal-width bins=10 legacy=False                 11
+equal-width bins=50 legacy=False                 11
+
+[R6] direction of top-50 genes
+ {
+ "imputed_negative_top12": 11,
+ "imputed_negative_top30": 19,
+ "imputed_negative_top50": 23,
+ "observed_negative_top12": 11,
+ "observed_negative_top30": 20,
+ "observed_negative_top50": 22,
+ "spearman_imputed_vs_observed": 0.9040576230492197
+}
+
+[R7] manuscript module fixed: true split |gap|=0.332, abs activity diff=0.0292; rank of true split by |gap| among 10 distinct partitions: 1; by activity diff: 2
+     groupA                    mode  module  abs_activity_diff  observed_gap_top12  overlap_fig  abs_gap
+ko2,ko3,ko4 manuscript module fixed       6             0.0292              -0.332           12    0.332
+ko2,ko4,wt2 manuscript module fixed       6             0.0220              -0.237           10    0.237
+ko3,ko4,wt2 manuscript module fixed       6             0.0017              -0.165            9    0.165
+ko2,ko4,wt4 manuscript module fixed       6             0.0327              -0.162            5    0.162
+ko3,ko4,wt4 manuscript module fixed       6             0.0125              -0.140            6    0.140
+ko2,ko4,wt1 manuscript module fixed       6             0.0075              -0.103            6    0.103
+ko3,ko4,wt1 manuscript module fixed       6             0.0128              -0.080            6    0.080
+ko2,ko3,wt2 manuscript module fixed       6             0.0089              -0.061            8    0.061
+ko4,wt2,wt4 manuscript module fixed       6             0.0055              -0.019            7    0.019
+ko2,ko3,wt4 manuscript module fixed       6             0.0199              -0.012            5    0.012
+
+[R7] procedure (module re-chosen): true split |gap|=0.332, abs activity diff=0.0292; rank of true split by |gap| among 10 distinct partitions: 2; by activity diff: 5
+     groupA                         mode  module  abs_activity_diff  observed_gap_top12  overlap_fig  abs_gap
+ko2,wt2,wt4 procedure (module re-chosen)       3             0.0416              -0.409            0    0.409
+ko2,ko3,ko4 procedure (module re-chosen)       6             0.0292              -0.332           12    0.332
+ko3,wt2,wt4 procedure (module re-chosen)       3             0.0296              -0.300            0    0.300
+ko3,ko4,wt2 procedure (module re-chosen)       4             0.0190              -0.296            6    0.296
+ko3,wt1,wt4 procedure (module re-chosen)       6             0.0220               0.237           10    0.237
+ko2,ko3,wt4 procedure (module re-chosen)       3             0.0323              -0.230            0    0.230
+ko4,wt1,wt4 procedure (module re-chosen)       4             0.0204               0.178            3    0.178
+ko3,wt1,wt2 procedure (module re-chosen)       6             0.0327               0.162            5    0.162
+ko3,ko4,wt4 procedure (module re-chosen)       2             0.0130               0.021            1    0.021
+ko2,ko3,wt1 procedure (module re-chosen)       2             0.0144               0.001            3    0.001
+
+[R8] per-state, figure 12 genes
+        state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+   Migrating                 2200           -0.224               False                 11                1                   1       12     0.006348
+ Postmitotic                 1638           -0.197                True                 11                6                   1       12     0.006348
+  Progenitor                  125           -0.297               False                  9                1                   1       12     0.145996
+Synaptogenic                  315           -0.278               False                 11                4                   1       12     0.006348
+per-state, module top-50 genes
+        state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+   Migrating                 2200           -0.010               False                 24                6                   2       50     0.887725
+ Postmitotic                 1638            0.041               False                 21               14                   3       50     0.322236
+  Progenitor                  125           -0.130               False                 29                4                   3       50     0.322236
+Synaptogenic                  315           -0.002               False                 22               12                   2       50     0.479888
+done excitatory 2507s
+
+==========================================================================================
+ astrocyte (checkpoint clusters; figure 2k genes; branch progenitor->synaptogenic)
+figure genes present: 12 of 12
+state  Homeostatic  Progenitor  Stressed  Synaptogenic
+batch                                                 
+wt1           38.6        32.9      13.6          15.0
+wt2           43.9        29.9      11.2          15.0
+wt4           47.7        21.1       8.6          22.6
+ko2           36.1        34.8      11.0          18.1
+ko3           43.2        18.1       7.6          31.1
+ko4           41.1        33.5       5.5          19.8
+
+synaptogenic branch: pooled log2CPM per mouse
+           ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT
+Nrg1    11.02  11.25  11.15  11.67  11.14  11.36      -0.25
+Ctnna2   9.32   9.33   9.35   9.94   9.64   9.62      -0.40
+Zbtb20  10.02  10.00  10.44  10.83  10.41  10.11      -0.30
+Cadm2    9.83   9.96   9.50  10.30  10.02  10.17      -0.40
+Csmd1    9.53   9.65   9.46  10.40   9.38   9.65      -0.26
+Nlgn1    9.48   9.67   9.42  10.06   9.45   9.78      -0.24
+Grik2    8.50   8.54   8.63   9.12   8.76   8.57      -0.26
+Nkain2   8.59   8.72   8.37   9.20   8.99   8.88      -0.47
+Robo2    7.72   7.70   7.88   7.72   7.58   7.86       0.05
+Adgrb3  10.07  10.06  10.01  10.47  10.07  10.34      -0.25
+Mt1      9.97  10.51   9.86   9.62   9.32  10.30       0.36
+Ftl1    10.41  10.41  10.34   9.99  10.22  10.10       0.28
+       state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+  Progenitor                  287           -0.223                True                  9                4                   0       12     0.145996
+Synaptogenic                  188           -0.172               False                 10                6                   2       12     0.038574
+
+homeostatic branch: pooled log2CPM per mouse
+           ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT
+Nrg1    11.76  12.12  11.94  12.55  12.03  12.12      -0.29
+Ctnna2   9.32   9.28   9.32   9.95   9.60   9.77      -0.46
+Zbtb20  10.42  10.58  10.74  11.14  10.81  10.68      -0.30
+Cadm2   10.00  10.02   9.82  10.56  10.29  10.32      -0.44
+Csmd1   10.50  10.67  10.56  11.26  10.62  10.87      -0.34
+Nlgn1    9.57   9.64   9.56  10.22   9.68  10.00      -0.38
+Grik2    8.79   8.74   8.84   9.33   8.87   8.80      -0.21
+Nkain2   9.71  10.10   9.80  10.31  10.24  10.27      -0.40
+Robo2    7.68   7.52   7.84   7.93   7.90   7.94      -0.24
+Adgrb3   9.89   9.57   9.76  10.31   9.87   9.96      -0.30
+Mt1     10.04  10.57  10.16   9.88   9.76  10.81       0.11
+Ftl1    10.34  10.45  10.27   9.93  10.16  10.04       0.31
+      state  min_cells_per_mouse  set_gap_log2cpm  set_mice_separated  genes_lower_in_KO  genes_separated  genes_welch_p<0.05  n_genes  sign_test_p
+Homeostatic                  549           -0.233                True                 10                8                   3       12     0.038574
+ Progenitor                  287           -0.223                True                  9                4                   0       12     0.145996
+ALL DONE

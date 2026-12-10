@@ -1,0 +1,5 @@
+state,min_cells_per_mouse,set_gap_log2cpm,set_mice_separated,genes_lower_in_KO,genes_separated,genes_welch_p<0.05,n_genes,sign_test_p
+Migrating,2200,-0.01,False,24,6,2,50,0.887724827340783
+Postmitotic,1638,0.041,False,21,14,3,50,0.3222363203575469
+Progenitor,125,-0.13,False,29,4,3,50,0.3222363203575469
+Synaptogenic,315,-0.002,False,22,12,2,50,0.47988766169832786

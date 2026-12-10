@@ -1,0 +1,7 @@
+dropped,most_divergent_module,selected_module_rank,selected_KO_minus_WT,top12_overlap_fig(selected module),top12_overlap_fig(procedure)
+ko2,5,1,-0.071,12,12
+ko3,5,1,-0.0764,10,10
+ko4,5,1,-0.0613,9,9
+wt1,5,1,-0.0638,11,11
+wt2,5,1,-0.0657,10,10
+wt4,5,1,-0.0771,9,9

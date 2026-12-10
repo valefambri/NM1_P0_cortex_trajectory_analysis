@@ -1,0 +1,86 @@
+interneuron_seed1 (10384, 13933)
+2026-12-10 21:29:42,439 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 1038 cells in validation set.
+
+2026-12-10 21:47:20,099 | INFO : Early stopping has been triggered.
+2026-12-10 21:47:21,640 | INFO : Added `.obsm['decipher_v']`: the Decipher v space.
+2026-12-10 21:47:21,645 | INFO : Added `.obsm['decipher_z']`: the Decipher z space.
+2026-12-10 21:47:22,010 | INFO : Overwriting existing decipher model.
+trained in 1073 s
+2026-12-10 21:47:31,165 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 21:47:31,167 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 21:48:42,626 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 21:48:48,587 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+new clusters (rows) vs checkpoint states
+ decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+decipher_clusters                                               
+0                          0       3345           36          44
+1                          0         67         2447           0
+2                          0        142            2        2153
+3                          0          6         1557           1
+4                        582          2            0           0
+ARI 0.746; agreement after mapping 0.971; missing states []
+state % by mouse under refit
+ decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+batch                                                           
+wt1                      5.2       31.9         46.3        16.7
+wt2                      3.1       38.5         39.8        18.5
+wt4                      4.9       34.2         38.4        22.5
+ko2                      8.2       21.8         45.6        24.4
+ko3                      6.8       38.9         29.3        25.0
+ko4                      7.0       21.2         43.3        28.5
+2026-12-10 21:48:49,299 | INFO : Trajectory selected_path : ['2', '1', '0'])
+2026-12-10 21:48:49,302 | INFO : Added trajectory selected_path to `adata.uns['decipher']['trajectories']`.
+2026-12-10 21:48:49,530 | INFO : Added `.obs['decipher_time']`: the decipher time of each cell.
+2026-12-10 21:48:51,793 | INFO : Added `.layers['imputed']`: the Decipher imputed data.
+selected_path {
+ "frac_at_max_time": 0.19775510204081634,
+ "spearman_depth_time": -0.4765666493241148,
+ "spearman_time_vs_checkpoint": 0.9275962852343517,
+ "n_time_compared": 9800,
+ "most_divergent_module": {
+  "module": 1,
+  "KO_minus_WT": 0.056945040822029114,
+  "rank_by_abs_diff": 1,
+  "mice_separated": true,
+  "top12": [
+   "Dcc",
+   "Fabp7",
+   "Dbi",
+   "Ckb",
+   "Sox6",
+   "mt-Atp6",
+   "mt-Co2",
+   "H3f3a",
+   "Selenoh",
+   "Rps27l",
+   "Meis2",
+   "mt-Nd1"
+  ],
+  "top12_overlap_figure": 2,
+  "top50_overlap_figure": 2
+ },
+ "module_best_matching_figure": {
+  "module": 4,
+  "KO_minus_WT": -0.041902557015419006,
+  "rank_by_abs_diff": 3,
+  "mice_separated": true,
+  "top12": [
+   "Dcc",
+   "Ccser1",
+   "Foxp2",
+   "Lsamp",
+   "Mpped2",
+   "Pbx3",
+   "Dlgap1",
+   "Tenm2",
+   "Gm20754",
+   "Runx1t1",
+   "Rbfox1",
+   "Robo1"
+  ],
+  "top12_overlap_figure": 6,
+  "top50_overlap_figure": 9
+ }
+}
+DONE interneuron_seed1

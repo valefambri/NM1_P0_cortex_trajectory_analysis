@@ -1,0 +1,23 @@
+{
+ "tag": "excitatory_seed0",
+ "n_cells": 52361,
+ "train_seconds": 2014.3927788734436,
+ "n_new_clusters": 4,
+ "n_ref_clusters": 5,
+ "ARI_vs_checkpoint": 0.6641082983588893,
+ "agreement_after_mapping": 0.868031550199576,
+ "states_recovered": [
+  "Microglia",
+  "Migrating",
+  "Postmitotic"
+ ],
+ "states_missing": [
+  "Progenitor",
+  "Synaptogenic"
+ ],
+ "traj": {
+  "selected_path": {
+   "skipped": "state missing after refit"
+  }
+ }
+}

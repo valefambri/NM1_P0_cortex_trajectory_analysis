@@ -1,0 +1,444 @@
+
+====================================================================================================
+ interneuron decipher_cin_prog.h5
+cells in trajectory (9802, 13933) NaN time 0
+
+[A] pseudotime range 0.09110681285028872 2.237178404434868
+fraction of cells at exact max: 0.011 (n=106); at exact min: 0.133 (n=1301)
+within 1% of max: 0.284 ; within 1% of min: 0.144
+       at_max  at_min
+batch                
+ko2     0.014   0.180
+ko3     0.009   0.158
+ko4     0.011   0.205
+wt1     0.011   0.086
+wt2     0.013   0.074
+wt4     0.009   0.138
+             at_max  at_min
+state                      
+Migrating     0.001   0.000
+Postmitotic   0.025   0.000
+Progenitor    0.000   0.592
+cells per 25 bins (bin 25 = dropped by legacy binning):
+row_0    0    1    2   3   4   5   6   7   8   9   10  11   12  13   14  15   16   17   18   19   20   21   22   23    24  25
+col_0                                                                                                                        
+NM1 KO  851  104   68  53  60  34  34  38  66  50  76  75  116  92   94  78  228  103   65   96  122  112  128  171  1167  43
+WT      704   95  117  87  86  74  61  63  81  58  57  57   85  78  118  85  257  298  133  184  233  249  255  235  1865  63
+
+[B] depth
+spearman log(total_counts) vs decipher_time: -0.503
+  vs decipher_v0: -0.430
+  vs decipher_v1: 0.514
+  vs decipher_z dims: [-0.21  0.04 -0.14  0.61  0.36  0.23  0.25 -0.05  0.43 -0.48]
+median total counts by batch x state
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2       2740.0       2346.0      6443.0
+ko3       2718.0       2046.0      6360.0
+ko4       3915.0       4138.0      9440.0
+wt1       2556.0       1918.0      6891.0
+wt2       2730.0       2512.0      8267.0
+wt4       2478.0       2236.0      5668.0
+median pseudotime by batch
+ batch     ko2    ko3    ko4    wt1    wt2    wt4
+median  1.873  1.468  1.630  1.974  1.772  1.772
+mean    1.427  1.285  1.365  1.632  1.536  1.448
+state % by batch
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2         24.4         49.1        26.5
+ko3         42.4         31.0        26.5
+ko4         23.4         46.4        30.3
+wt1         36.1         48.2        15.7
+wt2         42.4         40.5        17.1
+wt4         37.0         40.4        22.6
+
+[C] NMF as configured: k=6 selected module 5
+HVG after selection: 2000 | genes with imputed>0 in <25% cells: 0 | min fraction>0: 1.0000
+NMF shape (9802, 2000) iters 152 (max_iter 500 -> converged=True)
+module ranking (repo method: abs diff of cell means)
+      module  mean_WT  mean_KO  KO_minus_WT  absolute_difference  cell_sd  diff_over_cell_sd  mouse_level_d  complete_separation
+0  Module_5   0.1803   0.1118      -0.0685               0.0685   0.1835            -0.4058        -4.3931                 True
+1  Module_4   0.1416   0.1934       0.0518               0.0518   0.2241             0.2497         3.1794                 True
+2  Module_0   0.1868   0.1597      -0.0271               0.0271   0.2283            -0.1059        -0.9716                False
+3  Module_3   0.2219   0.2010      -0.0210               0.0210   0.2603            -0.0406        -0.3169                False
+4  Module_1   0.1332   0.1535       0.0202               0.0202   0.2556             0.1157         1.1153                False
+5  Module_2   0.2767   0.2897       0.0131               0.0131   0.2111            -0.0094        -0.0503                False
+per-mouse mean module activity
+ batch        wt1     wt2     wt4     ko2     ko3     ko4
+Module_0  0.2177  0.1921  0.1602  0.1777  0.1426  0.1773
+Module_1  0.1113  0.1351  0.1474  0.1428  0.1412  0.1986
+Module_2  0.2605  0.2993  0.2694  0.2389  0.3338  0.2506
+Module_3  0.2510  0.2014  0.2182  0.2381  0.1671  0.2337
+Module_4  0.1223  0.1284  0.1666  0.2011  0.1881  0.1959
+Module_5  0.1923  0.1860  0.1669  0.1182  0.1194  0.0842
+
+[D] delta-AUC ranking of selected module
+top12 legacy : ['Dcc', 'Lsamp', 'Ccser1', 'Frmd4a', 'Foxp2', 'Mpped2', 'Ctnna2', 'Meis2', 'Robo1', 'Dlg2', 'Satb2', 'Kcnd2']
+top12 clipped: ['Dcc', 'Lsamp', 'Ccser1', 'Frmd4a', 'Foxp2', 'Mpped2', 'Ctnna2', 'Meis2', 'Robo1', 'Dlg2', 'Satb2', 'Kcnd2']
+figure genes : ['Dcc', 'Lsamp', 'Ccser1', 'Frmd4a', 'Foxp2', 'Mpped2', 'Ctnna2', 'Meis2', 'Robo1', 'Dlg2', 'Satb2', 'Kcnd2']
+overlap legacy vs figure: 12/12 ; clipped vs figure: 12/12 ; legacy vs clipped top30: 30/30
+figure genes in module top50: 12/12; missing: []
+figure genes: module with max loading
+ Module_5    11
+Module_2     1
+
+[E] stability across number of components
+k=4: best match module 0 cosine 0.863; top50 overlap 30/50; figure genes in its top50 7/12; rank of that module by abs diff: 1 of 4
+k=8: best match module 5 cosine 0.972; top50 overlap 43/50; figure genes in its top50 10/12; rank of that module by abs diff: 1 of 8
+
+[F] observed counts, per mouse
+
+-- gene set figure12 (12 genes): lineage log2CPM per mouse
+batch     ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT  separated
+Dcc     10.12  10.02   9.43  10.16  10.06   9.83     -0.160      False
+Lsamp    9.34   9.05   9.06   9.76   9.61   9.82     -0.580       True
+Ccser1   9.21   8.82   9.00   9.53   9.21   9.16     -0.290      False
+Frmd4a   8.36   8.08   7.69   8.54   8.31   8.94     -0.553      False
+Foxp2    8.00   8.12   8.24   9.11   9.07   8.98     -0.933       True
+Mpped2   9.43   9.56   9.35   9.89   9.99   9.44     -0.327      False
+Ctnna2  10.83  10.73  10.67  11.39  11.04  11.07     -0.423       True
+Meis2   10.31  10.68  10.27  10.65  10.79  10.66     -0.280      False
+Robo1    8.68   8.44   8.71   9.37   8.81   9.01     -0.453       True
+Dlg2     8.79   8.57   8.46   9.27   9.13   9.25     -0.610       True
+Satb2    7.30   6.76   5.19   7.06   7.03   8.03     -0.957      False
+Kcnd2    7.99   8.33   8.09   8.92   8.65   9.00     -0.720       True
+mean log2CPM over genes, per mouse (own mixture): {'ko2': 9.031000137329102, 'ko3': 8.928999900817871, 'ko4': 8.678999900817871, 'wt1': 9.470999717712402, 'wt2': 9.307999610900879, 'wt4': 9.432000160217285}
+within-state mean log2CPM per mouse
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2        9.699        8.767       8.023
+ko3        9.322        8.697       8.100
+ko4        9.261        8.486       7.837
+wt1       10.072        8.853       8.306
+wt2        9.668        8.955       8.343
+wt4       10.135        8.930       8.317
+cells per mouse x state
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2          285          574         309
+ko3          893          653         558
+ko4          199          395         258
+wt1          576          770         251
+wt2          786          751         318
+wt4          823          899         504
+within-state KO-WT gap: {'Migrating': -0.531000018119812, 'Postmitotic': -0.2630000114440918, 'Progenitor': -0.33500000834465027}
+mixture-weighted score per mouse, own mixture : {'ko2': 8.798, 'ko3': 8.804, 'ko4': 8.471, 'wt1': 9.207, 'wt2': 9.152, 'wt4': 9.237} gap -0.508
+mixture-weighted score per mouse, common mixture: {'ko2': 8.914, 'ko3': 8.773, 'ko4': 8.602, 'wt1': 9.145, 'wt2': 9.058, 'wt4': 9.201} gap -0.371
+=> pooled-lineage gap -0.524 ; own-mixture gap -0.508 ; common-mixture gap -0.371 ; share remaining after fixing mixture: 73%
+without ko4: own-mixture gap -0.398 ; common-mixture gap -0.291
+all 20 labelled 3v3 splits (true split = ko2,ko3,ko4):
+          groupA  gap_pooled  gap_fixedmix
+(ko2, ko3, ko4)      -0.524        -0.371
+(ko3, ko4, wt2)      -0.339        -0.276
+(ko2, ko4, wt2)      -0.272        -0.182
+(ko3, ko4, wt4)      -0.256        -0.180
+(ko3, ko4, wt1)      -0.230        -0.218
+(ko2, ko4, wt4)      -0.189        -0.086
+(ko2, ko4, wt1)      -0.162        -0.124
+(ko2, ko3, wt2)      -0.105        -0.067
+(ko2, ko3, wt4)      -0.022         0.028
+(ko4, wt2, wt4)      -0.004         0.009
+(ko2, ko3, wt1)       0.004        -0.009
+(ko4, wt1, wt2)       0.022        -0.028
+(ko4, wt1, wt4)       0.105         0.067
+(ko3, wt2, wt4)       0.162         0.124
+(ko3, wt1, wt2)       0.189         0.086
+(ko2, wt2, wt4)       0.230         0.218
+(ko2, wt1, wt2)       0.256         0.180
+(ko3, wt1, wt4)       0.272         0.182
+(ko2, wt1, wt4)       0.339         0.276
+(wt1, wt2, wt4)       0.524         0.371
+
+-- gene set rerun_top12 (12 genes): lineage log2CPM per mouse
+batch     ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT  separated
+Dcc     10.12  10.02   9.43  10.16  10.06   9.83     -0.160      False
+Lsamp    9.34   9.05   9.06   9.76   9.61   9.82     -0.580       True
+Ccser1   9.21   8.82   9.00   9.53   9.21   9.16     -0.290      False
+Frmd4a   8.36   8.08   7.69   8.54   8.31   8.94     -0.553      False
+Foxp2    8.00   8.12   8.24   9.11   9.07   8.98     -0.933       True
+Mpped2   9.43   9.56   9.35   9.89   9.99   9.44     -0.327      False
+Ctnna2  10.83  10.73  10.67  11.39  11.04  11.07     -0.423       True
+Meis2   10.31  10.68  10.27  10.65  10.79  10.66     -0.280      False
+Robo1    8.68   8.44   8.71   9.37   8.81   9.01     -0.453       True
+Dlg2     8.79   8.57   8.46   9.27   9.13   9.25     -0.610       True
+Satb2    7.30   6.76   5.19   7.06   7.03   8.03     -0.957      False
+Kcnd2    7.99   8.33   8.09   8.92   8.65   9.00     -0.720       True
+mean log2CPM over genes, per mouse (own mixture): {'ko2': 9.031000137329102, 'ko3': 8.928999900817871, 'ko4': 8.678999900817871, 'wt1': 9.470999717712402, 'wt2': 9.307999610900879, 'wt4': 9.432000160217285}
+within-state mean log2CPM per mouse
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2        9.699        8.767       8.023
+ko3        9.322        8.697       8.100
+ko4        9.261        8.486       7.837
+wt1       10.072        8.853       8.306
+wt2        9.668        8.955       8.343
+wt4       10.135        8.930       8.317
+cells per mouse x state
+ state  Migrating  Postmitotic  Progenitor
+batch                                    
+ko2          285          574         309
+ko3          893          653         558
+ko4          199          395         258
+wt1          576          770         251
+wt2          786          751         318
+wt4          823          899         504
+within-state KO-WT gap: {'Migrating': -0.531000018119812, 'Postmitotic': -0.2630000114440918, 'Progenitor': -0.33500000834465027}
+mixture-weighted score per mouse, own mixture : {'ko2': 8.798, 'ko3': 8.804, 'ko4': 8.471, 'wt1': 9.207, 'wt2': 9.152, 'wt4': 9.237} gap -0.508
+mixture-weighted score per mouse, common mixture: {'ko2': 8.914, 'ko3': 8.773, 'ko4': 8.602, 'wt1': 9.145, 'wt2': 9.058, 'wt4': 9.201} gap -0.371
+=> pooled-lineage gap -0.524 ; own-mixture gap -0.508 ; common-mixture gap -0.371 ; share remaining after fixing mixture: 73%
+without ko4: own-mixture gap -0.398 ; common-mixture gap -0.291
+all 20 labelled 3v3 splits (true split = ko2,ko3,ko4):
+          groupA  gap_pooled  gap_fixedmix
+(ko2, ko3, ko4)      -0.524        -0.371
+(ko3, ko4, wt2)      -0.339        -0.276
+(ko2, ko4, wt2)      -0.272        -0.182
+(ko3, ko4, wt4)      -0.256        -0.180
+(ko3, ko4, wt1)      -0.230        -0.218
+(ko2, ko4, wt4)      -0.189        -0.086
+(ko2, ko4, wt1)      -0.162        -0.124
+(ko2, ko3, wt2)      -0.105        -0.067
+(ko2, ko3, wt4)      -0.022         0.028
+(ko4, wt2, wt4)      -0.004         0.009
+(ko2, ko3, wt1)       0.004        -0.009
+(ko4, wt1, wt2)       0.022        -0.028
+(ko4, wt1, wt4)       0.105         0.067
+(ko3, wt2, wt4)       0.162         0.124
+(ko3, wt1, wt2)       0.189         0.086
+(ko2, wt2, wt4)       0.230         0.218
+(ko2, wt1, wt2)       0.256         0.180
+(ko3, wt1, wt4)       0.272         0.182
+(ko2, wt1, wt4)       0.339         0.276
+(wt1, wt2, wt4)       0.524         0.371
+
+all tested HVGs (n=2000): median KO-WT log2CPM -0.070; fraction KO<WT 0.57; fraction completely separated 0.29
+module top50: median KO-WT -0.484; fraction KO<WT 0.94; separated 0.68
+figure12: mean KO-WT -0.524; random 12-HVG sets as or more negative: 0.0000
+rerun_top12: mean KO-WT -0.524; random 12-HVG sets as or more negative: 0.0000
+random 12 from module top50: mean -0.493, 5th-95th pct -0.596 to -0.386
+done interneuron 57s
+
+====================================================================================================
+ excitatory decipher_exn_prog.h5
+cells in trajectory (51783, 16915) NaN time 0
+
+[A] pseudotime range 0.09105811811782219 2.9037422110905524
+fraction of cells at exact max: 0.263 (n=13612); at exact min: 0.018 (n=955)
+within 1% of max: 0.296 ; within 1% of min: 0.019
+       at_max  at_min
+batch                
+ko2     0.221   0.025
+ko3     0.283   0.017
+ko4     0.132   0.014
+wt1     0.280   0.022
+wt2     0.293   0.020
+wt4     0.319   0.012
+              at_max  at_min
+state                       
+Migrating      0.001   0.002
+Postmitotic    0.506   0.000
+Progenitor     0.000   0.674
+Synaptogenic   0.047   0.000
+cells per 25 bins (bin 25 = dropped by legacy binning):
+row_0    0    1    2    3    4    5    6    7    8    9    10    11    12   13   14   15   16   17   18   19   20   21   22    23    24    25
+col_0                                                                                                                                        
+NM1 KO  544  142  117  166  197  278  371  623  672  568  646  1072  4272  561  755  630  828  727  448  348  273  493  579  1033  1592  5008
+WT      624  140  131  231  228  366  420  595  672  507  498   851  3965  692  889  843  994  820  528  494  447  784  857  1428  2232  8604
+
+[B] depth
+spearman log(total_counts) vs decipher_time: -0.573
+  vs decipher_v0: -0.612
+  vs decipher_v1: -0.230
+  vs decipher_z dims: [-0.3  -0.58  0.11 -0.05  0.08  0.2   0.16 -0.54 -0.36 -0.14]
+median total counts by batch x state
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2       4554.0       1807.0      5516.0        5172.0
+ko3       4228.0       1764.0      6877.0        3110.0
+ko4       6724.0       2945.0      7482.0        8295.0
+wt1       4835.0       1919.0      6124.0        5089.0
+wt2       6272.0       2393.0      7686.0        5005.0
+wt4       3927.0       1798.0      4859.0        3057.0
+median pseudotime by batch
+ batch     ko2    ko3    ko4    wt1    wt2    wt4
+median  1.669  2.600  1.609  2.337  2.418  2.216
+mean    1.894  2.166  1.818  2.113  2.137  2.121
+state % by batch
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2         47.4         43.2         3.7           5.7
+ko3         30.2         61.1         2.7           6.0
+ko4         52.1         28.4         2.2          17.3
+wt1         34.9         51.1         2.9          11.1
+wt2         33.8         59.7         2.3           4.2
+wt4         37.4         58.0         1.8           2.9
+
+[C] NMF as configured: k=8 selected module 6
+HVG after selection: 2000 | genes with imputed>0 in <25% cells: 0 | min fraction>0: 1.0000
+NMF shape (51783, 2000) iters 446 (max_iter 500 -> converged=True)
+module ranking (repo method: abs diff of cell means)
+      module  mean_WT  mean_KO  KO_minus_WT  absolute_difference  cell_sd  diff_over_cell_sd  mouse_level_d  complete_separation
+0  Module_6   0.0828   0.1120       0.0292               0.0292   0.0624             0.4725         1.8521                False
+1  Module_0   0.1105   0.0821      -0.0284               0.0284   0.1092            -0.2717        -2.9911                 True
+2  Module_4   0.1346   0.1075      -0.0270               0.0270   0.1397            -0.1876        -2.2826                 True
+3  Module_3   0.1001   0.1131       0.0130               0.0130   0.1527             0.1190         0.6329                False
+4  Module_2   0.0837   0.0713      -0.0123               0.0123   0.1267            -0.0724        -0.7890                False
+5  Module_7   0.0590   0.0538      -0.0051               0.0051   0.0396            -0.1483        -0.9240                False
+6  Module_5   0.0392   0.0436       0.0044               0.0044   0.0954             0.0251         0.3159                False
+7  Module_1   0.1150   0.1109      -0.0041               0.0041   0.1514            -0.0286        -0.3820                False
+per-mouse mean module activity
+ batch        wt1     wt2     wt4     ko2     ko3     ko4
+Module_0  0.1010  0.1103  0.1195  0.0870  0.0863  0.0684
+Module_1  0.1237  0.1260  0.0996  0.1059  0.1115  0.1189
+Module_2  0.0794  0.0714  0.0959  0.0652  0.0687  0.0852
+Module_3  0.1294  0.0931  0.0778  0.0931  0.1091  0.1526
+Module_4  0.1506  0.1191  0.1302  0.1089  0.1086  0.1038
+Module_5  0.0427  0.0443  0.0325  0.0483  0.0460  0.0324
+Module_6  0.0669  0.0811  0.0985  0.1202  0.0932  0.1216
+Module_7  0.0574  0.0630  0.0577  0.0521  0.0625  0.0459
+
+[D] delta-AUC ranking of selected module
+top12 legacy : ['Ptprd', 'Satb2', 'Cadm2', 'Macrod2', 'Nrg3', 'Ralyl', 'Dlg2', 'Frmd4b', 'Dab1', 'Dbi', 'Mef2c', 'Nrxn1']
+top12 clipped: ['Ptprd', 'Satb2', 'Cadm2', 'Macrod2', 'Nrg3', 'Ralyl', 'Dlg2', 'Frmd4b', 'Dab1', 'Mef2c', 'Dbi', 'Nrxn1']
+figure genes : ['Ptprd', 'Satb2', 'Cadm2', 'Macrod2', 'Nrg3', 'Ralyl', 'Dlg2', 'Frmd4b', 'Dab1', 'Dbi', 'Mef2c', 'Nrxn1']
+overlap legacy vs figure: 12/12 ; clipped vs figure: 12/12 ; legacy vs clipped top30: 30/30
+figure genes in module top50: 12/12; missing: []
+figure genes: module with max loading
+ Module_7    10
+Module_5     1
+Module_0     1
+
+[E] stability across number of components
+k=6: best match module 0 cosine 0.635; top50 overlap 17/50; figure genes in its top50 11/12; rank of that module by abs diff: 2 of 6
+k=10: best match module 6 cosine 0.989; top50 overlap 44/50; figure genes in its top50 10/12; rank of that module by abs diff: 1 of 10
+
+[F] observed counts, per mouse
+
+-- gene set figure12 (12 genes): lineage log2CPM per mouse
+batch      ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT  separated
+Ptprd    11.76  11.70  11.45  12.14  11.96  12.16     -0.450       True
+Satb2    10.36  10.00   9.85  10.54  10.61  10.63     -0.523       True
+Cadm2    10.98  11.02  10.71  11.37  11.28  11.27     -0.403       True
+Macrod2  10.66  10.75  10.40  10.93  10.83  10.92     -0.290       True
+Nrg3     10.02  10.06   9.74  10.34  10.36  10.49     -0.457       True
+Ralyl     9.71   9.62   9.52  10.16   9.87   9.95     -0.377       True
+Dlg2     10.50  10.58  10.39  10.95  10.71  10.97     -0.387       True
+Frmd4b    9.54   9.62   9.31  10.02   9.87   9.63     -0.350       True
+Dab1     10.41  10.48  10.30  10.87  10.61  10.69     -0.327       True
+Dbi       8.17   8.04   7.61   7.65   7.80   7.80      0.190      False
+Mef2c    10.34  10.21  10.05  10.52  10.33  10.76     -0.337      False
+Nrxn1    10.58  10.82  10.65  11.06  10.84  10.98     -0.277       True
+mean log2CPM over genes, per mouse (own mixture): {'ko2': 10.253000259399414, 'ko3': 10.241999626159668, 'ko4': 9.99899959564209, 'wt1': 10.54699993133545, 'wt2': 10.42300033569336, 'wt4': 10.520999908447266}
+within-state mean log2CPM per mouse
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2       10.010       10.834       7.499         9.077
+ko3        9.570       10.800       7.491         9.272
+ko4        9.926       10.749       7.101         8.861
+wt1       10.171       11.139       7.627         9.243
+wt2        9.905       10.924       7.496         9.338
+wt4       10.101       10.910       7.858         9.462
+cells per mouse x state
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2         4692         4283         368           564
+ko3         2200         4446         196           435
+ko4         3001         1638         125           995
+wt1         3571         5225         295          1139
+wt2         2532         4473         174           315
+wt4         4152         6447         195           322
+within-state KO-WT gap: {'Migrating': -0.2240000069141388, 'Postmitotic': -0.19699999690055847, 'Progenitor': -0.296999990940094, 'Synaptogenic': -0.27799999713897705}
+mixture-weighted score per mouse, own mixture : {'ko2': 10.22, 'ko3': 10.247, 'ko4': 9.915, 'wt1': 10.489, 'wt2': 10.434, 'wt4': 10.512} gap -0.351
+mixture-weighted score per mouse, common mixture: {'ko2': 10.285, 'ko3': 10.111, 'ko4': 10.183, 'wt1': 10.519, 'wt2': 10.31, 'wt4': 10.399} gap -0.216
+=> pooled-lineage gap -0.332 ; own-mixture gap -0.351 ; common-mixture gap -0.216 ; share remaining after fixing mixture: 62%
+without ko4: own-mixture gap -0.245 ; common-mixture gap -0.211
+all 20 labelled 3v3 splits (true split = ko2,ko3,ko4):
+          groupA  gap_pooled  gap_fixedmix
+(ko2, ko3, ko4)      -0.332        -0.216
+(ko3, ko4, wt2)      -0.219        -0.200
+(ko2, ko4, wt2)      -0.211        -0.083
+(ko3, ko4, wt4)      -0.154        -0.141
+(ko2, ko4, wt4)      -0.146        -0.024
+(ko3, ko4, wt1)      -0.137        -0.061
+(ko2, ko4, wt1)      -0.129         0.055
+(ko2, ko3, wt2)      -0.049        -0.131
+(ko4, wt2, wt4)      -0.033        -0.007
+(ko4, wt1, wt2)      -0.016         0.072
+(ko2, ko3, wt4)       0.016        -0.072
+(ko2, ko3, wt1)       0.033         0.007
+(ko4, wt1, wt4)       0.049         0.131
+(ko3, wt2, wt4)       0.129        -0.055
+(ko2, wt2, wt4)       0.137         0.061
+(ko3, wt1, wt2)       0.146         0.024
+(ko2, wt1, wt2)       0.154         0.141
+(ko3, wt1, wt4)       0.211         0.083
+(ko2, wt1, wt4)       0.219         0.200
+(wt1, wt2, wt4)       0.332         0.216
+
+-- gene set rerun_top12 (12 genes): lineage log2CPM per mouse
+batch      ko2    ko3    ko4    wt1    wt2    wt4  KOminusWT  separated
+Ptprd    11.76  11.70  11.45  12.14  11.96  12.16     -0.450       True
+Satb2    10.36  10.00   9.85  10.54  10.61  10.63     -0.523       True
+Cadm2    10.98  11.02  10.71  11.37  11.28  11.27     -0.403       True
+Macrod2  10.66  10.75  10.40  10.93  10.83  10.92     -0.290       True
+Nrg3     10.02  10.06   9.74  10.34  10.36  10.49     -0.457       True
+Ralyl     9.71   9.62   9.52  10.16   9.87   9.95     -0.377       True
+Dlg2     10.50  10.58  10.39  10.95  10.71  10.97     -0.387       True
+Frmd4b    9.54   9.62   9.31  10.02   9.87   9.63     -0.350       True
+Dab1     10.41  10.48  10.30  10.87  10.61  10.69     -0.327       True
+Dbi       8.17   8.04   7.61   7.65   7.80   7.80      0.190      False
+Mef2c    10.34  10.21  10.05  10.52  10.33  10.76     -0.337      False
+Nrxn1    10.58  10.82  10.65  11.06  10.84  10.98     -0.277       True
+mean log2CPM over genes, per mouse (own mixture): {'ko2': 10.253000259399414, 'ko3': 10.241999626159668, 'ko4': 9.99899959564209, 'wt1': 10.54699993133545, 'wt2': 10.42300033569336, 'wt4': 10.520999908447266}
+within-state mean log2CPM per mouse
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2       10.010       10.834       7.499         9.077
+ko3        9.570       10.800       7.491         9.272
+ko4        9.926       10.749       7.101         8.861
+wt1       10.171       11.139       7.627         9.243
+wt2        9.905       10.924       7.496         9.338
+wt4       10.101       10.910       7.858         9.462
+cells per mouse x state
+ state  Migrating  Postmitotic  Progenitor  Synaptogenic
+batch                                                  
+ko2         4692         4283         368           564
+ko3         2200         4446         196           435
+ko4         3001         1638         125           995
+wt1         3571         5225         295          1139
+wt2         2532         4473         174           315
+wt4         4152         6447         195           322
+within-state KO-WT gap: {'Migrating': -0.2240000069141388, 'Postmitotic': -0.19699999690055847, 'Progenitor': -0.296999990940094, 'Synaptogenic': -0.27799999713897705}
+mixture-weighted score per mouse, own mixture : {'ko2': 10.22, 'ko3': 10.247, 'ko4': 9.915, 'wt1': 10.489, 'wt2': 10.434, 'wt4': 10.512} gap -0.351
+mixture-weighted score per mouse, common mixture: {'ko2': 10.285, 'ko3': 10.111, 'ko4': 10.183, 'wt1': 10.519, 'wt2': 10.31, 'wt4': 10.399} gap -0.216
+=> pooled-lineage gap -0.332 ; own-mixture gap -0.351 ; common-mixture gap -0.216 ; share remaining after fixing mixture: 62%
+without ko4: own-mixture gap -0.245 ; common-mixture gap -0.211
+all 20 labelled 3v3 splits (true split = ko2,ko3,ko4):
+          groupA  gap_pooled  gap_fixedmix
+(ko2, ko3, ko4)      -0.332        -0.216
+(ko3, ko4, wt2)      -0.219        -0.200
+(ko2, ko4, wt2)      -0.211        -0.083
+(ko3, ko4, wt4)      -0.154        -0.141
+(ko2, ko4, wt4)      -0.146        -0.024
+(ko3, ko4, wt1)      -0.137        -0.061
+(ko2, ko4, wt1)      -0.129         0.055
+(ko2, ko3, wt2)      -0.049        -0.131
+(ko4, wt2, wt4)      -0.033        -0.007
+(ko4, wt1, wt2)      -0.016         0.072
+(ko2, ko3, wt4)       0.016        -0.072
+(ko2, ko3, wt1)       0.033         0.007
+(ko4, wt1, wt4)       0.049         0.131
+(ko3, wt2, wt4)       0.129        -0.055
+(ko2, wt2, wt4)       0.137         0.061
+(ko3, wt1, wt2)       0.146         0.024
+(ko2, wt1, wt2)       0.154         0.141
+(ko3, wt1, wt4)       0.211         0.083
+(ko2, wt1, wt4)       0.219         0.200
+(wt1, wt2, wt4)       0.332         0.216
+
+all tested HVGs (n=2000): median KO-WT log2CPM -0.129; fraction KO<WT 0.70; fraction completely separated 0.19
+module top50: median KO-WT 0.085; fraction KO<WT 0.44; separated 0.42
+figure12: mean KO-WT -0.332; random 12-HVG sets as or more negative: 0.0004
+rerun_top12: mean KO-WT -0.332; random 12-HVG sets as or more negative: 0.0004
+random 12 from module top50: mean 0.024, 5th-95th pct -0.095 to 0.142
+done excitatory 321s

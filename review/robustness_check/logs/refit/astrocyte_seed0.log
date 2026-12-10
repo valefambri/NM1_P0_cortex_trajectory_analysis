@@ -1,0 +1,114 @@
+astrocyte_seed0 (9981, 14808)
+2026-12-10 22:20:10,887 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 998 cells in validation set.
+
+2026-12-10 22:31:18,220 | INFO : Early stopping has been triggered.
+2026-12-10 22:31:18,856 | INFO : Added `.obsm['decipher_v']`: the Decipher v space.
+2026-12-10 22:31:18,856 | INFO : Added `.obsm['decipher_z']`: the Decipher z space.
+2026-12-10 22:31:18,862 | INFO : Overwriting existing decipher model.
+trained in 672 s
+2026-12-10 22:31:19,501 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:31:19,501 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:32:02,404 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:32:07,911 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+new clusters (rows) vs checkpoint states
+ decipher_clusters  Homeostatic  Microglia  Progenitor  Stressed  Synaptogenic
+decipher_clusters                                                            
+0                         3755          0          27       458            27
+1                           32          0        2303       140            94
+2                           99          1          67       297          1833
+3                            0        583           0         0             0
+4                            7          0         251         7             0
+ARI 0.741; agreement after mapping 0.874; missing states ['Stressed']
+state % by mouse under refit
+ decipher_clusters  Homeostatic  Microglia  Progenitor  Synaptogenic
+batch                                                              
+wt1                       43.7        5.5        33.3          17.6
+wt2                       47.6        4.6        30.6          17.2
+wt4                       47.0        7.7        20.5          24.8
+ko2                       38.9        5.0        35.6          20.4
+ko3                       41.5        7.2        17.1          34.1
+ko4                       40.2        4.6        35.4          19.9
+2026-12-10 22:32:08,287 | INFO : Trajectory path_1_to_2 : ['1', '2'])
+2026-12-10 22:32:08,312 | INFO : Added trajectory path_1_to_2 to `adata.uns['decipher']['trajectories']`.
+2026-12-10 22:32:08,348 | INFO : Added `.obs['decipher_time']`: the decipher time of each cell.
+2026-12-10 22:32:09,423 | INFO : Added `.layers['imputed']`: the Decipher imputed data.
+synaptogenic {
+ "frac_at_max_time": 0.021243422334827518,
+ "spearman_depth_time": -0.39369846973831424,
+ "most_divergent_module": {
+  "module": 2,
+  "KO_minus_WT": -0.10310481488704681,
+  "rank_by_abs_diff": 1,
+  "mice_separated": true,
+  "top12": [
+   "Csmd1",
+   "Nrg1",
+   "Nkain2",
+   "Nlgn1",
+   "Grid2",
+   "Cadm2",
+   "Ctnna2",
+   "Il1rapl1",
+   "Rora",
+   "Opcml",
+   "Npas3",
+   "Gpc6"
+  ],
+  "top12_overlap_figure": 6,
+  "top50_overlap_figure": 7
+ },
+ "module_best_matching_figure": {
+  "module": 3,
+  "KO_minus_WT": -0.05250874161720276,
+  "rank_by_abs_diff": 3,
+  "mice_separated": false,
+  "top12": [
+   "Csmd1",
+   "Nrg1",
+   "Nkain2",
+   "Gabrb1",
+   "Adgrv1",
+   "Slc35f1",
+   "Nlgn1",
+   "Cadm2",
+   "Ctnna2",
+   "Gli3",
+   "Tnc",
+   "Rora"
+  ],
+  "top12_overlap_figure": 6,
+  "top50_overlap_figure": 8
+ }
+}
+2026-12-10 22:32:22,201 | INFO : Trajectory path_1_to_0 : ['1', '0'])
+2026-12-10 22:32:22,237 | INFO : Added trajectory path_1_to_0 to `adata.uns['decipher']['trajectories']`.
+2026-12-10 22:32:22,264 | INFO : Added `.obs['decipher_time']`: the decipher time of each cell.
+2026-12-10 22:32:23,986 | INFO : Added `.layers['imputed']`: the Decipher imputed data.
+homeostatic {
+ "frac_at_max_time": 0.3023517814392339,
+ "spearman_depth_time": -0.3213977566962662,
+ "most_divergent_module": {
+  "module": 2,
+  "KO_minus_WT": -0.09722712635993958,
+  "rank_by_abs_diff": 1,
+  "mice_separated": true,
+  "top12": [
+   "Csmd1",
+   "Nkain2",
+   "Npas3",
+   "Gm29260",
+   "Ctnna2",
+   "Grid2",
+   "Adgrb3",
+   "Il1rapl1",
+   "Maml2",
+   "Opcml",
+   "Pde4d",
+   "Nrg3"
+  ],
+  "top12_overlap_figure": null,
+  "top50_overlap_figure": null
+ }
+}
+DONE astrocyte_seed0

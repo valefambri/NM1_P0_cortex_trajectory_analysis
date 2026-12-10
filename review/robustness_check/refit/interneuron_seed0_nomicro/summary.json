@@ -1,0 +1,111 @@
+{
+ "tag": "interneuron_seed0_nomicro",
+ "n_cells": 9800,
+ "train_seconds": 1281.8781998157501,
+ "n_new_clusters": 4,
+ "n_ref_clusters": 3,
+ "ARI_vs_checkpoint": 0.665233325798764,
+ "agreement_after_mapping": 0.943265306122449,
+ "states_recovered": [
+  "Migrating",
+  "Postmitotic",
+  "Progenitor"
+ ],
+ "states_missing": [],
+ "traj": {
+  "selected_path": {
+   "frac_at_max_time": 0.2589795918367347,
+   "spearman_depth_time": -0.548783963562785,
+   "spearman_time_vs_checkpoint": 0.958183070216513,
+   "n_time_compared": 9800,
+   "most_divergent_module": {
+    "module": 1,
+    "KO_minus_WT": 0.057686060667037964,
+    "rank_by_abs_diff": 1,
+    "mice_separated": true,
+    "top12": [
+     "Dcc",
+     "Meis2",
+     "Fabp7",
+     "Auts2",
+     "Hist1h1e",
+     "Ckb",
+     "Nfib",
+     "mt-Co2",
+     "Dbi",
+     "H3f3a",
+     "Ccnd2",
+     "1810037I17Rik"
+    ],
+    "top12_overlap_figure": 2,
+    "top50_overlap_figure": 2
+   },
+   "module_best_matching_figure": {
+    "module": 4,
+    "KO_minus_WT": -0.04261939227581024,
+    "rank_by_abs_diff": 3,
+    "mice_separated": true,
+    "top12": [
+     "Dcc",
+     "Foxp2",
+     "Pbx3",
+     "Ccser1",
+     "Meis2",
+     "Mpped2",
+     "Lsamp",
+     "Meis1",
+     "Adarb2",
+     "Flrt2",
+     "Pcdh9",
+     "Kcnd2"
+    ],
+    "top12_overlap_figure": 7,
+    "top50_overlap_figure": 9
+   },
+   "module_table": [
+    {
+     "module": "Module_1",
+     "mean_WT": 0.1444,
+     "mean_KO": 0.202,
+     "KO_minus_WT": 0.0577,
+     "absolute_difference": 0.0577
+    },
+    {
+     "module": "Module_0",
+     "mean_WT": 0.183,
+     "mean_KO": 0.1345,
+     "KO_minus_WT": -0.0485,
+     "absolute_difference": 0.0485
+    },
+    {
+     "module": "Module_4",
+     "mean_WT": 0.1632,
+     "mean_KO": 0.1206,
+     "KO_minus_WT": -0.0426,
+     "absolute_difference": 0.0426
+    },
+    {
+     "module": "Module_5",
+     "mean_WT": 0.088,
+     "mean_KO": 0.1013,
+     "KO_minus_WT": 0.0133,
+     "absolute_difference": 0.0133
+    },
+    {
+     "module": "Module_2",
+     "mean_WT": 0.2751,
+     "mean_KO": 0.2723,
+     "KO_minus_WT": -0.0028,
+     "absolute_difference": 0.0028
+    },
+    {
+     "module": "Module_3",
+     "mean_WT": 0.2223,
+     "mean_KO": 0.2247,
+     "KO_minus_WT": 0.0024,
+     "absolute_difference": 0.0024
+    }
+   ]
+  }
+ }
+}

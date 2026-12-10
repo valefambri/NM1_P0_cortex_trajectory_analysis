@@ -1,0 +1,97 @@
+scanpy 1.12.2 leidenalg 0.10.2 igraph 0.11.9
+## interneuron stored graph, resolution 0.10, Leiden seed 1
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0       3332            2           7
+1                          0          1         2956           0
+2                          0         34            0        2191
+3                          0        195         1084           0
+4                        582          0            0           0
+cells per mouse x cluster
+tmp      0    1    2    3    4
+batch                         
+wt1    538  503  257  299   87
+wt2    772  464  325  294   60
+wt4    697  693  510  326  114
+ko2    273  448  309  138  105
+ko3    865  521  563  155  152
+ko4    196  328  261   67   64
+## interneuron stored graph, resolution 0.10, Leiden seed 2
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0       3546            4           7
+1                          0          8         2972           0
+2                          0          6            0        2191
+3                          0          2         1066           0
+4                        582          0            0           0
+cells per mouse x cluster
+tmp      0    1    2    3    4
+batch                         
+wt1    575  504  251  267   87
+wt2    791  468  313  283   60
+wt4    820  703  505  198  114
+ko2    286  450  309  123  105
+ko3    887  526  561  130  152
+ko4    198  329  258   67   64
+## interneuron stored graph, resolution 0.10, Leiden seed 3
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0          0         4040           2
+1                          0       3562            2         117
+2                          0          0            0        2079
+3                        582          0            0           0
+cells per mouse x cluster
+tmp      0    1    2    3
+batch                    
+wt1    770  585  242   87
+wt2    750  816  289   60
+wt4    899  847  480  114
+ko2    574  306  288  105
+ko3    654  921  529  152
+ko4    395  206  251   64
+## interneuron stored graph, resolution 0.10, Leiden seed 4
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0       3561            4           7
+1                          0          1         2977           0
+2                          0          0            0        2191
+3                          0          0         1061           0
+4                        582          0            0           0
+cells per mouse x cluster
+tmp      0    1    2    3    4
+batch                         
+wt1    576  508  251  262   87
+wt2    792  468  313  282   60
+wt4    825  701  503  197  114
+ko2    286  450  309  123  105
+ko3    894  523  557  130  152
+ko4    199  328  258   67   64
+## excitatory stored graph, resolution 0.10, Leiden seed 1
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0        242        26336           0          1261
+1                          0      19728          171          80          2509
+2                          0        178            5        1273             0
+3                        578          0            0           0             0
+## excitatory stored graph, resolution 0.10, Leiden seed 2
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0        187        26402           0          1346
+1                          0      17220          105           0          2421
+2                          0       2741            5        1353             3
+3                        578          0            0           0             0
+## excitatory stored graph, resolution 0.10, Leiden seed 3
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0        318        26375           0          1323
+1                          0      11551           67        1353          2442
+2                          0       8279           70           0             5
+3                        578          0            0           0             0
+## excitatory stored graph, resolution 0.10, Leiden seed 4
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0         37        25727           0          1232
+1                          0      12151          332        1353          2531
+2                          0       7960          453           0             7
+3                        578          0            0           0             0
+G2 DONE

@@ -1,0 +1,52 @@
+       lineage        group tested padj05 padj10 down05 up05 frac_lfc_neg fig_n fig_lfc_neg fig_p05 fig_padj10 fig_padj05 fig_median_lfc
+1    astrocyte  Homeostatic  12379    251    418     36  215        0.522    12          10       5          3          2         -0.191
+2    astrocyte      lineage  14153    351    552     32  319        0.520    12           9       4          2          1         -0.182
+3    astrocyte   Progenitor  12155    265    421     15  250        0.517    12           9       4          2          1         -0.168
+4    astrocyte     Stressed   6900     10     16      3    7        0.503    12           6       1          0          0         -0.011
+5    astrocyte Synaptogenic  10997    152    267      8  144        0.524    12          10       3          2          2         -0.153
+6   excitatory      lineage  16396   1110   1624    350  760        0.504    12          11      11          8          7         -0.303
+7   excitatory    Migrating  14802    336    607     39  297        0.515    12          11       2          0          0         -0.164
+8   excitatory  Postmitotic  14334     74    180     30   44        0.496    12          11       6          0          0         -0.231
+9   excitatory   Progenitor  10293      2      2      0    2        0.519    12           9       0          0          0         -0.163
+10  excitatory Synaptogenic  11485    118    345     24   94        0.531    12          11       2          1          1         -0.210
+11 interneuron      lineage  13119    676   1052    230  446        0.514    12          12       8          7          6         -0.430
+12 interneuron    Migrating  10531    128    202     11  117        0.522    12          11       5          4          3         -0.407
+13 interneuron  Postmitotic  10787     79    286     16   63        0.512    12          11       3          1          0         -0.203
+14 interneuron   Progenitor  11127    162    262     27  135        0.516    12           9       5          3          2         -0.222
+        lineage   group    gene baseMean    lfc        p        q
+13    astrocyte lineage    Nrg1    40464 -0.181 1.83e-01 5.44e-01
+14    astrocyte lineage  Ctnna2     7371 -0.266 2.41e-02 1.87e-01
+15    astrocyte lineage  Zbtb20    14860 -0.215 1.07e-01 4.27e-01
+16    astrocyte lineage   Cadm2    11455 -0.220 4.93e-02 2.81e-01
+17    astrocyte lineage   Csmd1    15295 -0.210 1.44e-01 4.88e-01
+18    astrocyte lineage   Nlgn1     8980 -0.183 1.71e-01 5.29e-01
+19    astrocyte lineage   Grik2     4511 -0.095 4.72e-01 7.87e-01
+20    astrocyte lineage  Nkain2     9001 -0.295 5.00e-03 6.86e-02
+21    astrocyte lineage   Robo2     2384  0.028 8.11e-01 9.41e-01
+22    astrocyte lineage  Adgrb3    10261 -0.127 2.85e-01 6.45e-01
+23    astrocyte lineage     Mt1    11619  0.277 4.19e-01 7.49e-01
+24    astrocyte lineage    Ftl1    11457  0.450 4.97e-05 4.66e-03
+61   excitatory lineage   Ptprd   129924 -0.387 4.49e-04 9.42e-03
+62   excitatory lineage   Satb2    45188 -0.449 5.59e-04 1.08e-02
+63   excitatory lineage   Cadm2    76672 -0.341 5.62e-04 1.08e-02
+64   excitatory lineage Macrod2    59667 -0.224 2.99e-02 1.43e-01
+65   excitatory lineage    Nrg3    40133 -0.394 2.24e-04 5.97e-03
+66   excitatory lineage   Ralyl    31125 -0.317 2.45e-03 2.94e-02
+67   excitatory lineage    Dlg2    57209 -0.335 1.10e-03 1.73e-02
+68   excitatory lineage  Frmd4b    28248 -0.289 1.47e-02 9.23e-02
+69   excitatory lineage    Dab1    52350 -0.270 5.50e-03 4.88e-02
+70   excitatory lineage     Dbi     7987  0.267 5.47e-02 2.08e-01
+71   excitatory lineage   Mef2c    46031 -0.284 3.32e-02 1.53e-01
+72   excitatory lineage   Nrxn1    62748 -0.216 2.88e-02 1.41e-01
+121 interneuron lineage     Dcc     6031 -0.053 7.27e-01 8.70e-01
+122 interneuron lineage   Lsamp     4288 -0.501 9.53e-06 9.41e-04
+123 interneuron lineage  Ccser1     3491 -0.208 1.01e-01 3.19e-01
+124 interneuron lineage  Frmd4a     2000 -0.475 5.33e-03 5.35e-02
+125 interneuron lineage   Foxp2     2437 -0.848 3.91e-16 9.13e-13
+126 interneuron lineage  Mpped2     4796 -0.264 4.77e-02 2.03e-01
+127 interneuron lineage  Ctnna2    12203 -0.348 1.76e-03 2.60e-02
+128 interneuron lineage   Meis2     9232 -0.188 1.26e-01 3.60e-01
+129 interneuron lineage   Robo1     2815 -0.384 4.68e-03 4.92e-02
+130 interneuron lineage    Dlg2     2980 -0.528 2.13e-06 4.15e-04
+131 interneuron lineage   Satb2      830 -0.727 2.74e-01 5.39e-01
+132 interneuron lineage   Kcnd2     2259 -0.642 5.27e-07 1.55e-04

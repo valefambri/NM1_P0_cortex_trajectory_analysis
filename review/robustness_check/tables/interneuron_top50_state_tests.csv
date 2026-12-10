@@ -1,0 +1,4 @@
+state,min_cells_per_mouse,set_gap_log2cpm,set_mice_separated,genes_lower_in_KO,genes_separated,genes_welch_p<0.05,n_genes,sign_test_p
+Migrating,199,-0.4,True,43,12,1,50,2.098677427397888e-07
+Postmitotic,395,-0.26,True,43,18,4,50,2.098677427397888e-07
+Progenitor,251,-0.315,True,41,19,8,50,5.614100093254137e-06

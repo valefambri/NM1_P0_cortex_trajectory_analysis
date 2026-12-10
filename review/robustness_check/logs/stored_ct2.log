@@ -1,0 +1,47 @@
+scanpy 1.12.2
+## excitatory config resolution 0.1 state_labels {'3': 'Progenitor', '1': 'Migrating', '2': 'Synaptogenic', '0': 'Postmitotic', '4': 'Microglia'}
+stored cluster sizes: {'0': 26512, '1': 20148, '2': 3770, '3': 1353, '4': 578}
+uns keys: ['ann_broad_colors', 'condition_colors', 'decipher', 'decipher_clusters_colors', 'decipher_z_clusters', 'decipher_z_neighbors', 'dendrogram_decipher_clusters', 'pca', 'rank_genes_groups']
+## stored latent, resolution 0.15
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0         21        20757           0             0
+1                          0      12261          974           0           100
+2                          0       5709            8        1350             2
+3                          0         46         4686           3          1336
+4                          0         54            0           0          2328
+5                          0       2057           87           0             4
+6                        578          0            0           0             0
+Synaptogenic best cluster 4 recall 0.618 precision 0.977
+## stored latent, resolution 0.2
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0         61        17011           0             0
+1                          0      11144          708           0             0
+2                          0       8767          127         204             1
+3                          0          4         8333           0             6
+4                          0        172          333           0          3761
+5                          0          0            0        1149             2
+6                        578          0            0           0             0
+Synaptogenic best cluster 4 recall 0.998 precision 0.882
+## stored latent, resolution 0.3
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0          1        15330           0             0
+1                          0       8878          934           0             1
+2                          0       5689          244           0             3
+3                          0       5295            0          62             0
+4                          0          6         5042           0             6
+5                          0        148         4558           0             5
+6                          0        129            0           0          2428
+7                          0          2          403           0          1325
+8                          0          0            1        1291             2
+9                        578          0            0           0             0
+Synaptogenic best cluster 6 recall 0.644 precision 0.95
+## interneuron config resolution 0.1 state_labels {'2': 'Progenitor', '1': 'Migrating', '0': 'Postmitotic', '3': 'Microglia'}
+stored cluster sizes: {'0': 4042, '1': 3562, '2': 2198, '3': 582}
+uns keys: ['ann_broad_colors', 'condition_colors', 'decipher', 'decipher_clusters_colors', 'decipher_z_clusters', 'decipher_z_neighbors', 'dendrogram_decipher_clusters', 'pca', 'rank_genes_groups']
+## astrocyte config resolution 0.15 state_labels {'1': 'Progenitor', '2': 'Synaptogenic', '0': 'Homeostatic', '3': 'Stressed', '4': 'Microglia'}
+stored cluster sizes: {'0': 3893, '1': 2648, '2': 1954, '3': 902, '4': 584}
+uns keys: ['ann_broad_colors', 'condition_colors', 'decipher', 'decipher_clusters_colors', 'decipher_z_clusters', 'decipher_z_neighbors', 'dendrogram_decipher_clusters', 'pca', 'rank_genes_groups']
+CT2 DONE

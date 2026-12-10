@@ -1,0 +1,85 @@
+interneuron_seed0_nomicro (9800, 13933)
+2026-12-10 22:15:42,510 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 980 cells in validation set.
+
+2026-12-10 22:36:02,991 | INFO : Early stopping has been triggered.
+2026-12-10 22:36:03,822 | INFO : Added `.obsm['decipher_v']`: the Decipher v space.
+2026-12-10 22:36:03,822 | INFO : Added `.obsm['decipher_z']`: the Decipher z space.
+2026-12-10 22:36:03,850 | INFO : Overwriting existing decipher model.
+trained in 1233 s
+2026-12-10 22:36:11,853 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:36:11,853 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:36:57,115 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:37:00,800 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+new clusters (rows) vs checkpoint states
+ decipher_clusters  Migrating  Postmitotic  Progenitor
+decipher_clusters                                    
+0                       3224          181          34
+1                        204         2315           5
+2                        128            0        2159
+3                          4         1546           0
+ARI 0.665; agreement after mapping 0.943; missing states []
+state % by mouse under refit
+ decipher_clusters  Migrating  Postmitotic  Progenitor
+batch                                                
+wt1                     34.0         49.3        16.7
+wt2                     41.9         39.7        18.4
+wt4                     33.2         42.8        24.0
+ko2                     23.1         49.9        27.0
+ko3                     43.2         29.8        27.0
+ko4                     23.7         45.5        30.8
+2026-12-10 22:37:01,445 | INFO : Trajectory selected_path : ['2', '1', '0'])
+2026-12-10 22:37:01,454 | INFO : Added trajectory selected_path to `adata.uns['decipher']['trajectories']`.
+2026-12-10 22:37:01,550 | INFO : Added `.obs['decipher_time']`: the decipher time of each cell.
+2026-12-10 22:37:06,288 | INFO : Added `.layers['imputed']`: the Decipher imputed data.
+selected_path {
+ "frac_at_max_time": 0.2589795918367347,
+ "spearman_depth_time": -0.548783963562785,
+ "spearman_time_vs_checkpoint": 0.958183070216513,
+ "n_time_compared": 9800,
+ "most_divergent_module": {
+  "module": 1,
+  "KO_minus_WT": 0.057686060667037964,
+  "rank_by_abs_diff": 1,
+  "mice_separated": true,
+  "top12": [
+   "Dcc",
+   "Meis2",
+   "Fabp7",
+   "Auts2",
+   "Hist1h1e",
+   "Ckb",
+   "Nfib",
+   "mt-Co2",
+   "Dbi",
+   "H3f3a",
+   "Ccnd2",
+   "1810037I17Rik"
+  ],
+  "top12_overlap_figure": 2,
+  "top50_overlap_figure": 2
+ },
+ "module_best_matching_figure": {
+  "module": 4,
+  "KO_minus_WT": -0.04261939227581024,
+  "rank_by_abs_diff": 3,
+  "mice_separated": true,
+  "top12": [
+   "Dcc",
+   "Foxp2",
+   "Pbx3",
+   "Ccser1",
+   "Meis2",
+   "Mpped2",
+   "Lsamp",
+   "Meis1",
+   "Adarb2",
+   "Flrt2",
+   "Pcdh9",
+   "Kcnd2"
+  ],
+  "top12_overlap_figure": 7,
+  "top50_overlap_figure": 9
+ }
+}
+DONE interneuron_seed0_nomicro

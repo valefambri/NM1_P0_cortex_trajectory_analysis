@@ -1,0 +1,17 @@
+setting,n_genes,match_module,cosine,top50_overlap,match_rank_by_divergence,match_KO_minus_WT,match_mice_separated,match_top12_overlap_fig,most_divergent_module,most_divergent_is_match,procedure_top12_overlap_fig
+configured k=6,2000,5,1.0,50,1,-0.0685,True,12,5,True,12
+k=4,2000,0,0.863,30,1,-0.0614,True,7,0,True,7
+k=5,2000,0,0.864,30,1,-0.061,True,7,0,True,7
+k=7,2000,5,1.0,49,1,-0.0691,True,11,5,True,11
+k=8,2000,5,0.972,43,1,-0.0547,True,10,5,True,10
+k=9,2000,8,0.973,43,1,-0.0586,True,10,8,True,10
+k=10,2000,8,0.972,43,1,-0.0552,True,10,8,True,10
+k=11,2000,8,0.964,42,2,-0.0468,True,10,5,False,10
+k=12,2000,8,0.957,39,2,-0.0502,True,10,4,False,1
+seed=0,2000,5,1.0,50,1,-0.0685,True,12,5,True,12
+seed=1,2000,5,1.0,50,1,-0.0685,True,12,5,True,12
+seed=2,2000,5,1.0,50,1,-0.0685,True,12,5,True,12
+seed=3,2000,5,1.0,50,1,-0.0685,True,12,5,True,12
+init=nndsvda,2000,0,1.0,50,3,-0.0275,True,12,4,False,3
+hvg=1000,1000,0,0.773,15,1,-0.046,True,3,0,True,3
+hvg=3000,3000,0,0.996,35,1,-0.0707,True,10,0,True,10

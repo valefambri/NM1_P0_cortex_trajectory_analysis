@@ -1,0 +1,24 @@
+{
+ "interneuron": {
+  "direction": {
+   "imputed_negative_top12": 12,
+   "imputed_negative_top30": 25,
+   "imputed_negative_top50": 41,
+   "observed_negative_top12": 12,
+   "observed_negative_top30": 28,
+   "observed_negative_top50": 47,
+   "spearman_imputed_vs_observed": 0.3257142857142857
+  }
+ },
+ "excitatory": {
+  "direction": {
+   "imputed_negative_top12": 11,
+   "imputed_negative_top30": 19,
+   "imputed_negative_top50": 23,
+   "observed_negative_top12": 11,
+   "observed_negative_top30": 20,
+   "observed_negative_top50": 22,
+   "spearman_imputed_vs_observed": 0.9040576230492197
+  }
+ }
+}

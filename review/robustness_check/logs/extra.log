@@ -1,0 +1,112 @@
+================================================================================ 
+ excitatory (52361, 16915)
+[M1] state markers (pooled log2CPM)
+           marker_of  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic    highest_in    ok
+Hmgn2    Progenitor       7.60       7.60         6.50       10.51          7.09    Progenitor  True
+Eomes    Progenitor       1.33       5.86         3.20        9.33          3.34    Progenitor  True
+Sox11     Migrating       6.89      11.22         9.92       10.67         10.92     Migrating  True
+Sox4      Migrating       7.69      10.69         9.57       10.60         10.20     Migrating  True
+Slit3  Synaptogenic       1.76       4.67         5.64        2.22          9.65  Synaptogenic  True
+Nrp1   Synaptogenic       7.76       8.44         8.24        4.78         10.13  Synaptogenic  True
+Ptprd   Postmitotic       8.23      11.46        12.73        8.80          9.95   Postmitotic  True
+Dlg2    Postmitotic       7.17      10.23        11.54        6.18          9.43   Postmitotic  True
+Celf2   Postmitotic       9.29      12.03        12.81       10.59         11.91   Postmitotic  True
+marker highest in named state, n mice of 6: [('Hmgn2', 'Progenitor', 6), ('Eomes', 'Progenitor', 6), ('Sox11', 'Migrating', 6), ('Sox4', 'Migrating', 5), ('Slit3', 'Synaptogenic', 6), ('Nrp1', 'Synaptogenic', 6), ('Ptprd', 'Postmitotic', 6), ('Dlg2', 'Postmitotic', 6), ('Celf2', 'Postmitotic', 6)]
+[M2] ann_broad x state
+ col_0                     Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+row_0                                                                                
+Excitatory neurons                1      18005        26367          39          3761
+Intermediate progenitors          0       2141          140        1314             9
+Microglia                       577          2            5           0             0
+         annot_Microglia  annot_other
+Cx3cr1             10.48         2.50
+P2ry12              9.25         2.35
+C1qa               11.68         1.01
+C1qb               11.94         1.21
+Csf1r               9.98         0.64
+Tmem119             6.55         0.11
+Neurod2             5.00         8.29
+Neurod6             5.67         9.14
+Satb2               6.77        10.37
+Tubb3               7.19        10.05
+Stmn2               7.26        10.25
+Dlx5                1.93         1.47
+Gad2                3.76         3.44
+Slc1a3              5.19         6.20
+Aldh1l1             1.06         1.32
+cells labelled Microglia: 584 | with >=2 of 6 microglia markers detected: 98.6% | with 0 microglia markers: 0.9% | 0 microglia markers and >=2 neuronal markers: 0.7%
+Microglia-labelled cells per mouse: {'ko3': 154, 'wt4': 114, 'ko2': 105, 'wt1': 87, 'ko4': 64, 'wt2': 60}
+================================================================================ 
+ interneuron (10384, 13933)
+[M1] state markers (pooled log2CPM)
+          marker_of  Microglia  Migrating  Postmitotic  Progenitor   highest_in    ok
+Hmgb2   Progenitor       8.98       7.87         6.07       12.09   Progenitor  True
+H2afz   Progenitor      10.28       9.94         9.33       12.19   Progenitor  True
+Meis2    Migrating       6.41      11.67         8.33       10.39    Migrating  True
+Pbx1     Migrating       6.88      11.05         9.39        9.71    Migrating  True
+Nav3     Migrating       7.94      11.17        10.19        8.86    Migrating  True
+Erbb4  Postmitotic       6.02      11.98        13.30        8.64  Postmitotic  True
+Grip1  Postmitotic       5.20       9.81        11.21        7.76  Postmitotic  True
+Nrg3   Postmitotic       6.64       8.04        11.04        6.68  Postmitotic  True
+marker highest in named state, n mice of 6: [('Hmgb2', 'Progenitor', 6), ('H2afz', 'Progenitor', 6), ('Meis2', 'Migrating', 6), ('Pbx1', 'Migrating', 6), ('Nav3', 'Migrating', 6), ('Erbb4', 'Postmitotic', 6), ('Grip1', 'Postmitotic', 6), ('Nrg3', 'Postmitotic', 6)]
+[M2] ann_broad x state
+ col_0                    Microglia  Migrating  Postmitotic  Progenitor
+row_0                                                                 
+Cortical interneurons            0       3232         4041          16
+Interneuron progenitors          0        328            1        2182
+Microglia                      582          2            0           0
+         annot_Microglia  annot_other
+Cx3cr1             10.48         2.54
+P2ry12              9.25         2.62
+C1qa               11.69         1.24
+C1qb               11.94         1.08
+Csf1r               9.98         0.59
+Tmem119             6.56         0.00
+Neurod2             5.01         5.76
+Neurod6             5.67         6.82
+Satb2               6.77         7.16
+Tubb3               7.19         9.72
+Stmn2               7.26        10.05
+Dlx5                1.93         7.12
+Gad2                3.76         8.97
+Slc1a3              5.20         6.83
+Aldh1l1             1.06         2.00
+cells labelled Microglia: 584 | with >=2 of 6 microglia markers detected: 98.6% | with 0 microglia markers: 0.9% | 0 microglia markers and >=2 neuronal markers: 0.7%
+Microglia-labelled cells per mouse: {'ko3': 154, 'wt4': 114, 'ko2': 105, 'wt1': 87, 'ko4': 64, 'wt2': 60}
+================================================================================ 
+ astrocyte (9981, 14808)
+[M1] state markers (pooled log2CPM)
+             marker_of  Homeostatic  Microglia  Progenitor  Stressed  Synaptogenic    highest_in     ok
+H2afz      Progenitor         9.64      10.28       12.00      9.54         10.29    Progenitor   True
+Hmgb2      Progenitor         8.81       8.97       11.79      8.55          8.86    Progenitor   True
+Top2a      Progenitor         3.60       7.58       10.08      7.42          5.32    Progenitor   True
+Csmd1     Homeostatic        11.40       6.38        9.56     11.40          9.90   Homeostatic   True
+Nrg1      Homeostatic        12.73       6.29       10.96     12.81         11.67      Stressed  False
+Sparcl1  Synaptogenic         9.51       2.86        8.60      9.35         10.38  Synaptogenic   True
+Ptn      Synaptogenic        12.57       7.39       11.67     12.01         12.98  Synaptogenic   True
+marker highest in named state, n mice of 6: [('H2afz', 'Progenitor', 6), ('Hmgb2', 'Progenitor', 6), ('Top2a', 'Progenitor', 6), ('Csmd1', 'Homeostatic', 4), ('Nrg1', 'Homeostatic', 2), ('Sparcl1', 'Synaptogenic', 6), ('Ptn', 'Synaptogenic', 6)]
+[M2] ann_broad x state
+ col_0         Homeostatic  Microglia  Progenitor  Stressed  Synaptogenic
+row_0                                                                   
+Astrocytes           3801          0         443       847          1849
+Cycling glia           92          0        2205        55           105
+Microglia               0        584           0         0             0
+         annot_Microglia  annot_other
+Cx3cr1             10.48         2.13
+P2ry12              9.25         3.02
+C1qa               11.69         0.90
+C1qb               11.94         1.20
+Csf1r               9.98         0.60
+Tmem119             6.56         0.07
+Neurod2             5.00         5.02
+Neurod6             5.67         6.01
+Satb2               6.77         6.09
+Tubb3               7.19         7.40
+Stmn2               7.26         7.49
+Dlx5                1.93         1.46
+Gad2                3.76         3.87
+Slc1a3              5.19        10.87
+Aldh1l1             1.06         7.49
+cells labelled Microglia: 584 | with >=2 of 6 microglia markers detected: 98.6% | with 0 microglia markers: 0.9% | 0 microglia markers and >=2 neuronal markers: 0.7%
+Microglia-labelled cells per mouse: {'ko3': 154, 'wt4': 114, 'ko2': 105, 'wt1': 87, 'ko4': 64, 'wt2': 60}
+EXTRA DONE

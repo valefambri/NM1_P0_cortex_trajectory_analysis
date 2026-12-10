@@ -1,0 +1,164 @@
+def cell_clusters(adata, leiden_resolution=1.0, n_neighbors=10, seed=0, rep_key="decipher_z"):
+    """Compute the cell clusters using the scanpy Leiden algorithm on the Decipher z representation.
+
+    Parameters
+    ----------
+    adata : sc.AnnData
+        The annotated data matrix.
+    leiden_resolution : float, default 1.0
+        The resolution of the Leiden algorithm.
+    n_neighbors : int, default 10
+        The number of neighbors to use to compute the neighbors graph.
+    seed : int, default 0
+        The random seed to use in the scanpy functions.
+    rep_key : str, default "decipher_z"
+        The key in `adata.obsm` where the Decipher z representation is stored.
+
+    Returns
+    -------
+    `adata.obs['decipher_clusters']`
+        The cluster labels.
+
+    See Also
+    --------
+    scanpy.pp.neighbors
+    scanpy.tl.leiden
+    """
+
+    logger.info("Clustering cells using scanpy Leiden algorithm.")
+    neighbors_key = rep_key + "_neighbors"
+    cluster_key = rep_key + "_clusters"
+    logger.info(
+        f"Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation {rep_key}."
+    )
+    sc.pp.neighbors(
+        adata,
+        n_neighbors=n_neighbors,
+        random_state=seed,
+        use_rep=rep_key,
+        key_added=neighbors_key,
+    )
+    logger.info(
+        f"Step 2: Computing clusters with `sc.tl.leiden`, and resolution {leiden_resolution}."
+    )
+    sc.tl.leiden(
+        adata,
+        random_state=seed,
+        neighbors_key=neighbors_key,
+        key_added=cluster_key,
+        resolution=leiden_resolution,
+    )
+    adata.obs["decipher_clusters"] = pd.Categorical(adata.obs[cluster_key])
+
+    logging.info("Added `.obs['decipher_clusters']`: the cluster labels.")
+
+## excitatory obsp ['connectivities', 'decipher_z_neighbors_connectivities', 'decipher_z_neighbors_distances'] neighbors params {'method': 'umap', 'metric': 'euclidean', 'n_neighbors': 10, 'random_state': 0, 'use_rep': 'decipher_z'} clusters params {'n_iterations': -1, 'random_state': 0, 'resolution': 0.1}
+{'lineage': 'excitatory', 'resolution': 0.05, 'seed': 0, 'n_clusters': 3, 'ARI_vs_stored': 0.802, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.05, 'seed': 1, 'n_clusters': 3, 'ARI_vs_stored': 0.799, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.05, 'seed': 2, 'n_clusters': 3, 'ARI_vs_stored': 0.796, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.08, 'seed': 0, 'n_clusters': 4, 'ARI_vs_stored': 0.843, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.08, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.745, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.08, 'seed': 2, 'n_clusters': 4, 'ARI_vs_stored': 0.822, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.1, 'seed': 0, 'n_clusters': 5, 'ARI_vs_stored': 1.0, 'exact_partition': True}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0          0        26512           0             0
+1                          0      20148            0           0             0
+2                          0          0            0           0          3770
+3                          0          0            0        1353             0
+4                        578          0            0           0             0
+{'lineage': 'excitatory', 'resolution': 0.1, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.836, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.1, 'seed': 2, 'n_clusters': 4, 'ARI_vs_stored': 0.783, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.12, 'seed': 0, 'n_clusters': 6, 'ARI_vs_stored': 0.744, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.12, 'seed': 1, 'n_clusters': 5, 'ARI_vs_stored': 0.726, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.12, 'seed': 2, 'n_clusters': 5, 'ARI_vs_stored': 0.743, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.15, 'seed': 0, 'n_clusters': 5, 'ARI_vs_stored': 0.799, 'exact_partition': False}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+tmp                                                                           
+0                          0        314        26040           0             0
+1                          0      12956          192           0             0
+2                          0       6731           14        1353             2
+3                          0        147          266           0          3768
+4                        578          0            0           0             0
+{'lineage': 'excitatory', 'resolution': 0.15, 'seed': 1, 'n_clusters': 6, 'ARI_vs_stored': 0.532, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.15, 'seed': 2, 'n_clusters': 7, 'ARI_vs_stored': 0.698, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.2, 'seed': 0, 'n_clusters': 8, 'ARI_vs_stored': 0.481, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.2, 'seed': 1, 'n_clusters': 8, 'ARI_vs_stored': 0.526, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.2, 'seed': 2, 'n_clusters': 8, 'ARI_vs_stored': 0.555, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.3, 'seed': 0, 'n_clusters': 10, 'ARI_vs_stored': 0.308, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.3, 'seed': 1, 'n_clusters': 9, 'ARI_vs_stored': 0.363, 'exact_partition': False}
+{'lineage': 'excitatory', 'resolution': 0.3, 'seed': 2, 'n_clusters': 10, 'ARI_vs_stored': 0.339, 'exact_partition': False}
+## interneuron obsp ['connectivities', 'decipher_z_neighbors_connectivities', 'decipher_z_neighbors_distances'] neighbors params {'method': 'umap', 'metric': 'euclidean', 'n_neighbors': 10, 'random_state': 0, 'use_rep': 'decipher_z'} clusters params {'n_iterations': -1, 'random_state': 0, 'resolution': 0.1}
+{'lineage': 'interneuron', 'resolution': 0.05, 'seed': 0, 'n_clusters': 4, 'ARI_vs_stored': 0.999, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.05, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.982, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.05, 'seed': 2, 'n_clusters': 4, 'ARI_vs_stored': 0.938, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.08, 'seed': 0, 'n_clusters': 4, 'ARI_vs_stored': 0.911, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.08, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.925, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.08, 'seed': 2, 'n_clusters': 4, 'ARI_vs_stored': 0.971, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.1, 'seed': 0, 'n_clusters': 4, 'ARI_vs_stored': 1.0, 'exact_partition': True}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0          0         4042           0
+1                          0       3562            0           0
+2                          0          0            0        2198
+3                        582          0            0           0
+{'lineage': 'interneuron', 'resolution': 0.1, 'seed': 1, 'n_clusters': 5, 'ARI_vs_stored': 0.804, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.1, 'seed': 2, 'n_clusters': 5, 'ARI_vs_stored': 0.85, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.12, 'seed': 0, 'n_clusters': 5, 'ARI_vs_stored': 0.822, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.12, 'seed': 1, 'n_clusters': 5, 'ARI_vs_stored': 0.84, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.12, 'seed': 2, 'n_clusters': 5, 'ARI_vs_stored': 0.81, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.15, 'seed': 0, 'n_clusters': 6, 'ARI_vs_stored': 0.674, 'exact_partition': False}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+tmp                                                             
+0                          0          4         2974           2
+1                          0          0            0        2072
+2                          0       1862            3           7
+3                          0       1694            0         117
+4                          0          2         1065           0
+5                        582          0            0           0
+{'lineage': 'interneuron', 'resolution': 0.15, 'seed': 1, 'n_clusters': 6, 'ARI_vs_stored': 0.672, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.15, 'seed': 2, 'n_clusters': 6, 'ARI_vs_stored': 0.658, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.2, 'seed': 0, 'n_clusters': 8, 'ARI_vs_stored': 0.503, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.2, 'seed': 1, 'n_clusters': 9, 'ARI_vs_stored': 0.461, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.2, 'seed': 2, 'n_clusters': 8, 'ARI_vs_stored': 0.484, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.3, 'seed': 0, 'n_clusters': 10, 'ARI_vs_stored': 0.411, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.3, 'seed': 1, 'n_clusters': 10, 'ARI_vs_stored': 0.42, 'exact_partition': False}
+{'lineage': 'interneuron', 'resolution': 0.3, 'seed': 2, 'n_clusters': 10, 'ARI_vs_stored': 0.427, 'exact_partition': False}
+## astrocyte obsp ['connectivities', 'decipher_z_neighbors_connectivities', 'decipher_z_neighbors_distances'] neighbors params {'method': 'umap', 'metric': 'euclidean', 'n_neighbors': 10, 'random_state': 0, 'use_rep': 'decipher_z'} clusters params {'n_iterations': -1, 'random_state': 0, 'resolution': 0.15}
+{'lineage': 'astrocyte', 'resolution': 0.05, 'seed': 0, 'n_clusters': 3, 'ARI_vs_stored': 0.552, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.05, 'seed': 1, 'n_clusters': 3, 'ARI_vs_stored': 0.554, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.05, 'seed': 2, 'n_clusters': 3, 'ARI_vs_stored': 0.546, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.08, 'seed': 0, 'n_clusters': 4, 'ARI_vs_stored': 0.813, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.08, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.697, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.08, 'seed': 2, 'n_clusters': 4, 'ARI_vs_stored': 0.744, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.1, 'seed': 0, 'n_clusters': 5, 'ARI_vs_stored': 0.871, 'exact_partition': False}
+decipher_clusters  Homeostatic  Microglia  Progenitor  Stressed  Synaptogenic
+tmp                                                                          
+0                         3686          0          34        28             0
+1                           24          0        2431         0            58
+2                          145          0          59        16          1873
+3                           38          0         124       858            23
+4                            0        584           0         0             0
+{'lineage': 'astrocyte', 'resolution': 0.1, 'seed': 1, 'n_clusters': 4, 'ARI_vs_stored': 0.812, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.1, 'seed': 2, 'n_clusters': 5, 'ARI_vs_stored': 0.794, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.12, 'seed': 0, 'n_clusters': 5, 'ARI_vs_stored': 0.8, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.12, 'seed': 1, 'n_clusters': 5, 'ARI_vs_stored': 0.798, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.12, 'seed': 2, 'n_clusters': 5, 'ARI_vs_stored': 0.879, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.15, 'seed': 0, 'n_clusters': 6, 'ARI_vs_stored': 0.88, 'exact_partition': False}
+decipher_clusters  Homeostatic  Microglia  Progenitor  Stressed  Synaptogenic
+tmp                                                                          
+0                         3684          0           2        27             0
+1                           26          0        2460         0            73
+2                          145          0          61        15          1846
+3                           38          0           2       860            35
+4                            0        584           0         0             0
+5                            0          0         123         0             0
+{'lineage': 'astrocyte', 'resolution': 0.15, 'seed': 1, 'n_clusters': 6, 'ARI_vs_stored': 0.889, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.15, 'seed': 2, 'n_clusters': 6, 'ARI_vs_stored': 0.862, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.2, 'seed': 0, 'n_clusters': 6, 'ARI_vs_stored': 0.835, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.2, 'seed': 1, 'n_clusters': 6, 'ARI_vs_stored': 0.86, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.2, 'seed': 2, 'n_clusters': 6, 'ARI_vs_stored': 0.861, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.3, 'seed': 0, 'n_clusters': 8, 'ARI_vs_stored': 0.63, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.3, 'seed': 1, 'n_clusters': 10, 'ARI_vs_stored': 0.566, 'exact_partition': False}
+{'lineage': 'astrocyte', 'resolution': 0.3, 'seed': 2, 'n_clusters': 9, 'ARI_vs_stored': 0.571, 'exact_partition': False}
+GRAPH DONE

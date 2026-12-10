@@ -1,0 +1,223 @@
+2026-12-10 22:22:07,305 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:22:07,306 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:23:10,553 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.05.
+2026-12-10 22:23:53,962 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.05, 'configured': False, 'n_clusters': 3, 'n_clusters_ge50cells': 3, 'ARI_vs_stored': 0.806}
+2026-12-10 22:23:54,262 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:23:54,262 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:24:02,064 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:24:59,361 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.1, 'configured': True, 'n_clusters': 4, 'n_clusters_ge50cells': 4, 'ARI_vs_stored': 0.819}
+2026-12-10 22:24:59,738 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:24:59,738 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:25:12,870 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:26:02,094 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.15, 'configured': False, 'n_clusters': 7, 'n_clusters_ge50cells': 7, 'ARI_vs_stored': 0.575}
+2026-12-10 22:26:02,257 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:26:02,257 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:26:09,618 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:27:01,033 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.2, 'configured': False, 'n_clusters': 7, 'n_clusters_ge50cells': 7, 'ARI_vs_stored': 0.532}
+2026-12-10 22:27:01,330 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:27:01,331 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:27:08,827 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:28:02,474 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.3, 'configured': False, 'n_clusters': 10, 'n_clusters_ge50cells': 10, 'ARI_vs_stored': 0.406}
+2026-12-10 22:28:02,595 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:28:02,596 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:28:09,666 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:29:26,827 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'stored latent space', 'resolution': 0.5, 'configured': False, 'n_clusters': 14, 'n_clusters_ge50cells': 14, 'ARI_vs_stored': 0.216}
+2026-12-10 22:29:28,021 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 5236 cells in validation set.
+2026-12-10 22:29:34,210 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:29:34,210 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:29:41,566 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:30:38,079 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0', 'resolution': 0.1, 'configured': True, 'n_clusters': 4, 'n_clusters_ge50cells': 4, 'ARI_vs_stored': 0.664, 'Synaptogenic_recall': 0.518, 'Synaptogenic_precision': 0.116, 'Progenitor_recall': 1.0, 'Progenitor_precision': 0.165}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0        382        25110           0          1287
+1                          1      14354          485           0          1953
+2                          0       5410          916        1353           530
+3                        577          2            1           0             0
+2026-12-10 22:30:38,257 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:30:38,257 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:30:45,055 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:31:37,239 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0', 'resolution': 0.15, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.64, 'Synaptogenic_recall': 0.655, 'Synaptogenic_precision': 0.852, 'Progenitor_recall': 0.998, 'Progenitor_precision': 0.123}
+2026-12-10 22:31:37,364 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:31:37,364 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:31:45,826 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:32:39,512 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0', 'resolution': 0.2, 'configured': False, 'n_clusters': 7, 'n_clusters_ge50cells': 7, 'ARI_vs_stored': 0.423, 'Synaptogenic_recall': 0.461, 'Synaptogenic_precision': 0.972, 'Progenitor_recall': 1.0, 'Progenitor_precision': 0.196}
+2026-12-10 22:32:39,790 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:32:39,790 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:32:45,595 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:33:46,531 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0', 'resolution': 0.3, 'configured': False, 'n_clusters': 10, 'n_clusters_ge50cells': 10, 'ARI_vs_stored': 0.368, 'Synaptogenic_recall': 0.97, 'Synaptogenic_precision': 0.767, 'Progenitor_recall': 0.993, 'Progenitor_precision': 0.507}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0         83        13667           0            28
+1                          0         29         8653           0             9
+2                          0       7210          234           0             7
+3                          0       6057           22           6            22
+4                          0        710          397           1          3656
+5                          1       4202          310           0            30
+6                          0       1291            2        1343            13
+7                          0        460         1839           0             0
+8                          0        104         1387           3             5
+9                        577          2            1           0             0
+2026-12-10 22:33:46,655 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:33:46,655 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:33:52,557 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:34:33,712 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0', 'resolution': 0.5, 'configured': False, 'n_clusters': 13, 'n_clusters_ge50cells': 13, 'ARI_vs_stored': 0.25, 'Synaptogenic_recall': 0.665, 'Synaptogenic_precision': 0.789, 'Progenitor_recall': 0.998, 'Progenitor_precision': 0.334}
+2026-12-10 22:34:34,209 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 5236 cells in validation set.
+2026-12-10 22:35:11,387 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:35:11,419 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:35:24,349 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:36:08,376 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed1', 'resolution': 0.1, 'configured': True, 'n_clusters': 4, 'n_clusters_ge50cells': 4, 'ARI_vs_stored': 0.614, 'Synaptogenic_recall': 0.682, 'Synaptogenic_precision': 0.099, 'Progenitor_recall': 0.963, 'Progenitor_precision': 0.828}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0      19734         3687          50          2573
+1                          0        147        22818           0          1194
+2                          0        267            1        1303             3
+3                        578          0            6           0             0
+2026-12-10 22:36:09,659 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:36:09,659 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:36:20,895 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:37:23,485 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed1', 'resolution': 0.15, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.643, 'Synaptogenic_recall': 0.972, 'Synaptogenic_precision': 0.821, 'Progenitor_recall': 0.983, 'Progenitor_precision': 0.887}
+2026-12-10 22:37:23,602 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:37:23,602 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:37:28,826 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:38:25,317 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed1', 'resolution': 0.2, 'configured': False, 'n_clusters': 7, 'n_clusters_ge50cells': 7, 'ARI_vs_stored': 0.458, 'Synaptogenic_recall': 0.98, 'Synaptogenic_precision': 0.795, 'Progenitor_recall': 0.995, 'Progenitor_precision': 0.778}
+2026-12-10 22:38:25,434 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:38:25,434 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:38:30,604 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:39:23,155 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed1', 'resolution': 0.3, 'configured': False, 'n_clusters': 9, 'n_clusters_ge50cells': 9, 'ARI_vs_stored': 0.372, 'Synaptogenic_recall': 0.942, 'Synaptogenic_precision': 0.888, 'Progenitor_recall': 0.996, 'Progenitor_precision': 0.595}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0      10764          260           2           126
+1                          0        176         8754           0             6
+2                          0         80         8416           0            53
+3                          0       7870          232           0            17
+4                          0         47         7232           0            11
+5                          0        236          210           2          3551
+6                          0        909            2        1347             4
+7                          0         66         1400           2             2
+8                        578          0            6           0             0
+2026-12-10 22:39:23,276 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:39:23,276 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:39:28,461 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:40:12,788 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed1', 'resolution': 0.5, 'configured': False, 'n_clusters': 14, 'n_clusters_ge50cells': 14, 'ARI_vs_stored': 0.198, 'Synaptogenic_recall': 0.629, 'Synaptogenic_precision': 0.823, 'Progenitor_recall': 0.998, 'Progenitor_precision': 0.415}
+2026-12-10 22:40:14,032 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 5177 cells in validation set.
+2026-12-10 22:40:19,259 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:40:19,260 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:40:28,829 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:40:57,863 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0_nomicro', 'resolution': 0.1, 'configured': True, 'n_clusters': 3, 'n_clusters_ge50cells': 3, 'ARI_vs_stored': 0.796, 'Synaptogenic_recall': 0.66, 'Synaptogenic_precision': 0.11, 'Progenitor_recall': 0.881, 'Progenitor_precision': 0.981}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          1        610        26139           5          1282
+1                          0      19513          368         156          2488
+2                          0         23            0        1192             0
+2026-12-10 22:40:58,229 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:40:58,229 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:41:03,810 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:41:42,923 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0_nomicro', 'resolution': 0.15, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.615, 'Synaptogenic_recall': 0.631, 'Synaptogenic_precision': 0.158, 'Progenitor_recall': 0.99, 'Progenitor_precision': 0.716}
+2026-12-10 22:41:43,387 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:41:43,387 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:41:52,892 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:42:33,880 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0_nomicro', 'resolution': 0.2, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.481, 'Synaptogenic_recall': 0.957, 'Synaptogenic_precision': 0.828, 'Progenitor_recall': 0.884, 'Progenitor_precision': 0.981}
+2026-12-10 22:42:34,404 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:42:34,404 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:42:40,125 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:43:40,413 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0_nomicro', 'resolution': 0.3, 'configured': False, 'n_clusters': 9, 'n_clusters_ge50cells': 9, 'ARI_vs_stored': 0.327, 'Synaptogenic_recall': 0.613, 'Synaptogenic_precision': 0.833, 'Progenitor_recall': 0.885, 'Progenitor_precision': 0.98}
+decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0        169         9604           5             7
+1                          0       7829          871           0            36
+2                          1         11         7899           0             4
+3                          0       7663           63         150            33
+4                          0         91         7426           0            15
+5                          0       3897          208           0            14
+6                          0        448           14           1          2312
+7                          0         14          422           0          1349
+8                          0         24            0        1197             0
+2026-12-10 22:43:40,664 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:43:40,664 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:43:50,539 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:44:33,562 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'excitatory', 'source': 'excitatory_seed0_nomicro', 'resolution': 0.5, 'configured': False, 'n_clusters': 14, 'n_clusters_ge50cells': 14, 'ARI_vs_stored': 0.194, 'Synaptogenic_recall': 0.593, 'Synaptogenic_precision': 0.91, 'Progenitor_recall': 0.932, 'Progenitor_precision': 0.963}
+2026-12-10 22:44:37,752 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:44:37,752 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:44:45,321 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.05.
+2026-12-10 22:44:47,211 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.05, 'configured': False, 'n_clusters': 4, 'n_clusters_ge50cells': 4, 'ARI_vs_stored': 0.911}
+2026-12-10 22:44:47,239 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:44:47,239 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:44:49,475 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:44:51,667 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.1, 'configured': True, 'n_clusters': 4, 'n_clusters_ge50cells': 4, 'ARI_vs_stored': 0.997}
+2026-12-10 22:44:51,694 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:44:51,694 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:44:53,921 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:44:56,421 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.15, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.674}
+2026-12-10 22:44:56,448 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:44:56,448 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:44:58,670 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:45:01,482 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.2, 'configured': False, 'n_clusters': 8, 'n_clusters_ge50cells': 8, 'ARI_vs_stored': 0.474}
+2026-12-10 22:45:01,509 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:01,509 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:03,717 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:45:08,492 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.3, 'configured': False, 'n_clusters': 10, 'n_clusters_ge50cells': 10, 'ARI_vs_stored': 0.411}
+2026-12-10 22:45:08,519 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:08,519 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:10,736 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:45:14,227 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'interneuron', 'source': 'stored latent space', 'resolution': 0.5, 'configured': False, 'n_clusters': 12, 'n_clusters_ge50cells': 12, 'ARI_vs_stored': 0.366}
+2026-12-10 22:45:17,361 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:17,361 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:19,554 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.05.
+2026-12-10 22:45:22,330 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.05, 'configured': False, 'n_clusters': 3, 'n_clusters_ge50cells': 3, 'ARI_vs_stored': 0.547}
+2026-12-10 22:45:22,358 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:22,358 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:24,550 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 22:45:26,678 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.1, 'configured': False, 'n_clusters': 5, 'n_clusters_ge50cells': 5, 'ARI_vs_stored': 0.871}
+2026-12-10 22:45:26,704 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:26,704 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:28,903 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.15.
+2026-12-10 22:45:31,666 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.15, 'configured': True, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.88}
+2026-12-10 22:45:31,692 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:31,692 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:33,887 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.2.
+2026-12-10 22:45:36,643 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.2, 'configured': False, 'n_clusters': 6, 'n_clusters_ge50cells': 6, 'ARI_vs_stored': 0.835}
+2026-12-10 22:45:36,669 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:36,669 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:38,869 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.3.
+2026-12-10 22:45:41,915 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.3, 'configured': False, 'n_clusters': 8, 'n_clusters_ge50cells': 8, 'ARI_vs_stored': 0.63}
+2026-12-10 22:45:41,941 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 22:45:41,941 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 22:45:45,125 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.5.
+2026-12-10 22:45:49,985 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+{'lineage': 'astrocyte', 'source': 'stored latent space', 'resolution': 0.5, 'configured': False, 'n_clusters': 13, 'n_clusters_ge50cells': 13, 'ARI_vs_stored': 0.42}
+SWEEP DONE

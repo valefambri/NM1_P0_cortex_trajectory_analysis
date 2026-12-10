@@ -1,0 +1,32 @@
+excitatory_seed1 (52361, 16915)
+2026-12-10 20:57:31,718 | INFO : Added `.obs['decipher_split']`: the Decipher train/validation split.
+ 5236 cells in validation set.
+
+2026-12-10 21:55:24,808 | INFO : Early stopping has been triggered.
+2026-12-10 21:55:58,033 | INFO : Added `.obsm['decipher_v']`: the Decipher v space.
+2026-12-10 21:55:58,033 | INFO : Added `.obsm['decipher_z']`: the Decipher z space.
+2026-12-10 21:55:58,071 | INFO : Overwriting existing decipher model.
+trained in 3529 s
+2026-12-10 21:55:59,959 | INFO : Clustering cells using scanpy Leiden algorithm.
+2026-12-10 21:55:59,960 | INFO : Step 1: Computing neighbors with `sc.pp.neighbors`, with the representation decipher_z.
+2026-12-10 21:56:53,834 | INFO : Step 2: Computing clusters with `sc.tl.leiden`, and resolution 0.1.
+2026-12-10 21:57:20,356 | INFO : Added `.obs['decipher_clusters']`: the cluster labels.
+new clusters (rows) vs checkpoint states
+ decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor  Synaptogenic
+decipher_clusters                                                             
+0                          0        370        25968           0          1304
+1                          0      19678          534          65          2463
+2                          0        100            4        1288             3
+3                        578          0            6           0             0
+ARI 0.804; agreement after mapping 0.907; missing states ['Synaptogenic']
+state % by mouse under refit
+ decipher_clusters  Microglia  Migrating  Postmitotic  Progenitor
+batch                                                           
+wt1                      0.9       41.9         54.5         2.7
+wt2                      0.8       35.8         60.9         2.5
+wt4                      1.0       38.3         58.9         1.9
+ko2                      1.0       51.7         43.4         3.9
+ko3                      2.1       32.3         63.0         2.7
+ko4                      1.1       66.1         30.6         2.2
+selected_path skipped
+DONE excitatory_seed1
