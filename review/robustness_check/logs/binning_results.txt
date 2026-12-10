@@ -1,0 +1,18 @@
+
+excitatory
+Ordinal bins with an empty genotype: [19, 20, 21, 23, 24]
+Published equal-width: 25 bins, minimum per genotype 117, overlap 12/12
+Ptprd, Satb2, Cadm2, Macrod2, Nrg3, Ralyl, Dlg2, Frmd4b, Dab1, Dbi, Mef2c, Nrxn1
+Tie-safe quantiles, equal weights: 19 bins, minimum per genotype 811, overlap 11/12
+Satb2, Ptprd, Cadm2, Macrod2, Nrg3, Ralyl, Dab1, Dlg2, Mef2c, Frmd4b, Cck, Dbi
+Tie-safe quantiles, time-width weights: 19 bins, minimum per genotype 811, overlap 12/12
+Ptprd, Satb2, Cadm2, Macrod2, Nrg3, Ralyl, Frmd4b, Dlg2, Dab1, Dbi, Mef2c, Nrxn1
+
+interneuron
+Ordinal bins with an empty genotype: [0, 2, 19, 20, 21, 23]
+Published equal-width: 25 bins, minimum per genotype 34, overlap 12/12
+Dcc, Lsamp, Ccser1, Frmd4a, Foxp2, Mpped2, Ctnna2, Meis2, Robo1, Dlg2, Satb2, Kcnd2
+Tie-safe quantiles, equal weights: 17 bins, minimum per genotype 43, overlap 10/12
+Dcc, Lsamp, Ccser1, Frmd4a, Mpped2, Foxp2, Meis2, Ctnna2, Kcnd2, Enox1, Il1rapl1, Robo1
+Tie-safe quantiles, time-width weights: 17 bins, minimum per genotype 43, overlap 12/12
+Dcc, Lsamp, Ccser1, Frmd4a, Mpped2, Foxp2, Ctnna2, Meis2, Robo1, Dlg2, Satb2, Kcnd2

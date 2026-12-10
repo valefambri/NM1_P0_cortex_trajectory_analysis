@@ -3,6 +3,7 @@ warnings.filterwarnings("ignore"); os.environ["MPLBACKEND"]="Agg"
 REPO="/home/gencore/gas361/3_DATA/VF/NM1_P0_cortex_trajectory_analysis"; sys.path.insert(0,REPO+"/src")
 import numpy as np, pandas as pd, anndata as ad, scanpy as sc, yaml
 from scipy import sparse, stats
+from verify_binning import rank_intervals
 from nm1_trajectory.nmf import run_nmf, module_condition_difference, rank_module_genes_by_delta_auc
 from nm1_trajectory.plotting import module_weight_difference_table, plot_state_composition, plot_observed_scores, save_figure
 from nm1_trajectory.composition import state_fractions_by_sample
@@ -92,10 +93,14 @@ for lin in ["interneuron","excitatory"]:
     # R5 binning
     t=n0.obs["decipher_time"].astype(float).values; cond=n0.obs["condition"].astype(str).values
     order=np.argsort(np.asarray(n0.varm["nmf_H"])[:,sel])[::-1][:50]; X50=n0.X[:,order]; X50=X50.toarray() if sparse.issparse(X50) else np.asarray(X50); g50=np.asarray(n0.var_names)[order]
-    rank=stats.rankdata(t,method="ordinal")-1; qb=(rank*25//len(t)).astype(int)
-    dq=np.array([[X50[(qb==i)&(cond==KO)].mean(axis=0)-X50[(qb==i)&(cond==WT)].mean(axis=0)] for i in range(25)]).squeeze()
-    qtop=list(pd.Series(np.abs(dq).sum(axis=0),index=g50).sort_values(ascending=False).index[:12])
-    rows=[{"binning":"equal-count (25 quantile bins)","top12_overlap_fig":len(set(qtop)&set(fig))}]
+    # Keep tied cells together, including those at the pseudotime boundaries.
+    quantiles, edges = pd.qcut(t, 25, labels=False, retbins=True, duplicates="drop")
+    rows = []
+    for label, weights in [("equal weights", np.ones(len(edges) - 1)),
+                           ("time-width weights", np.diff(edges))]:
+        ranked, _ = rank_intervals(quantiles, weights, X50, cond)
+        overlap = len(set(g50[ranked]) & set(fig))
+        rows.append({"binning": f"tie-safe quantiles ({label})", "top12_overlap_fig": overlap})
     for legacy,bins in [(True,25),(False,25),(False,10),(False,50)]:
         _,_,rk=proc(n0,module=sel,legacy=legacy,bins=bins); rows.append({"binning":f"equal-width bins={bins} legacy={legacy}","top12_overlap_fig":len(set(rk['gene'].head(12))&set(fig))})
     bn=pd.DataFrame(rows); bn.to_csv(OUT+f"{lin}_binning.csv",index=False); P("\n[R5] binning\n",bn.to_string(index=False))

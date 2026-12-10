@@ -4,7 +4,7 @@ For Valentina. Covers the manuscript, the supplement, the Figure 4 source file, 
 
 ## Summary
 
-The paper asks whether NM1, a chromatin-associated myosin already tied to mitochondrial gene expression, also shapes how neurons mature. The strongest answer the data support today is this: NM1 loss lowers MitoTracker signal in cultured neurons, changes the time course of neurite growth, and is accompanied in P0 cortex by lower expression of adhesion and synaptic genes in developing neurons.
+NM1 loss lowers MitoTracker signal in cultured neurons and is accompanied by lower expression of adhesion and synaptic genes in P0 cortex. The neurite measurements add a specific observation: KO total length per neuron is greater than WT at DIV3 and lower than WT at DIV5. The independent culture measurements are needed to quantify that change across days.
 
 That is an interesting result. What a reviewer will challenge is the step from these associations to "couples" and "coordinates", and the statistics behind several panels, where the unit of analysis is cells or neurites and the experiment has three animals or cultures per genotype.
 
@@ -12,17 +12,17 @@ Figure 2 was where this was most exposed, so I ran the missing checks on your ob
 
 ## What is strong
 
-- **The interneuron programme holds at mouse level.** Of the 50 highest-loading genes of the interneuron module, 47 are lower in KO in raw counts and 27 are significantly lower in a per-mouse pseudobulk test. The module is recovered with 4 to 12 NMF components and with any one mouse removed. Of the three trajectory results, this is the best supported.
+- **The interneuron programme holds at mouse level.** Of the 50 highest-loading genes of the interneuron module, 47 are lower in KO in raw counts and 27 are significantly lower in a per-mouse pseudobulk test. A related module is recovered across 4 to 12 components. On the original six-mouse fit, it remains the highest-ranked genotype contrast when each mouse is omitted in turn. Of the three trajectory results, this is the best supported.
 - **The per-mouse scores separate the genotypes.** On raw counts, all three KO mice score below all three WT mice for the figure genes in both the excitatory and the interneuron lineage. These plots are not yet in the paper.
 - **The mitochondrial phenotype is the most consistent cellular result.** MitoTracker signal is lower in KO neurites and somata under both a Welch and a rank test at the neurite and soma level (Fig. 4h, i; I recomputed both from the source file), while TOM20 puncta density is unchanged. It connects directly to the earlier MEF work; point 7 covers what it still needs.
-- **The neurite time course is the most original observation.** More outgrowth at DIV3 followed by less at DIV5 (Supp. Fig. S4h-p) is a specific, testable phenotype and fits the growth-cone proteins that stay high in KO cortex.
-- **mRNA and protein are compared within the same tissue and stage.** The divergence for OXPHOS subunits (transcripts up, proteins down; Fig. 3g) is worth stating as a finding in its own right once the proteins are tested individually (point 9).
+- **Neurite total length and endpoints change relative to WT across days.** The direction switches between the separately fixed DIV3 and DIV5 cultures (S4i–k, o–p). Point 7 addresses the reversed width description and the unit of replication.
+- **Fig. 3g compares protein and RNA at the same developmental stage.** Several whole-cortex protein estimates and excitatory-neuron mRNA estimates point in opposite directions. Points 9 and 10 address the tests and tissue resolution.
 
 ## Main points, each with a proposed alternative
 
 ### 1. Lead Figure 2 with the interneurons, and report them at mouse level
 
-**The issue.** In Fig. 2e, h and k each bar is a difference between WT and KO cell means within pseudotime bins, and the error bar is the spread across bins. No panel of Figure 2 shows the three mice per genotype. Supp. Fig. S3j-l does draw each replicate as a thin line, as a mean z-score of the 12 selected genes along pseudotime, and there the WT and KO curves overlap for much of the excitatory and astrocyte trajectories. A reviewer will read the main figure as a weak effect resting on cells as replicates.
+Fig. 2e, h and k summarise KO–WT differences in cell means across pseudotime bins. The bars show the median difference and the whiskers its interquartile range across bins. S3j–l already show a thin curve per mouse. Adding the observed-count scores per mouse would show the size and consistency of the genotype difference without imputation. A difference averaged across bins can arise from a sustained level shift; a claim about the stage at which genotypes diverge needs separate evidence.
 
 **What the check shows.** The interneuron result is stronger than the figure makes it look.
 
@@ -33,7 +33,7 @@ Figure 2 was where this was most exposed, so I ran the missing checks on your ob
 
 **Do instead.**
 - Lead the single-cell section with the shared adhesion and synaptic programme in interneurons, and give less weight to the exact 12 genes.
-- Add the per-mouse score panel and the mouse-level counts (27 of 50; 6 of 12) to Fig. 2 or its supplement.
+- Add the per-mouse score panel and the mouse-level counts (27 of 50; 6 of 12) to Fig. 2 or its supplement. With the same state mixture in each mouse, the KO–WT gap in the plotted standardized score changes from −1.381 to −0.948 (69% retained). Each KO mouse still scores below each WT mouse.
 - Name as examples only genes that pass the per-mouse test, and replace *Dcc*.
 - Add the progenitor proportion with a per-mouse panel. Describe it as a larger share of progenitors at P0; one age cannot show a slower rate of maturation, and the proportion is sensitive to how much ganglionic eminence each dissection included.
 - Keep the selection caveat in the sentence itself: the genes were chosen for differing between genotypes in these same mice, and with three against three a complete separation corresponds to an exact rank p of 0.1.
@@ -49,11 +49,11 @@ Figure 2 was where this was most exposed, so I ran the missing checks on your ob
 - The 12 genes are not the top-weighted ones. The analysis takes the module's 50 highest-loading genes and keeps the 12 whose WT and KO curves diverge most.
 - The 12 genuinely belong to the module, but their direction does not describe it. Eleven of the 12 are lower in KO in raw counts, against 22 of the 50, and the module's mean activity is higher in KO. The S3j legend calls the curve the activity of the most divergent module, shown as the mean z-score of the top 12 genes; for this lineage those are different things.
 
-The module itself is also less robust than in interneurons. Across the 4 to 12 NMF components I tested, it appears only with seven or more, a different module is selected when any of three mice is left out, and when the whole procedure is repeated on arbitrary groupings of the six mice, one grouping gives a larger difference (0.41 log2 CPM) than the true genotypes (0.33).
+Across the 4 to 12 components tested, a close match to excitatory module 6 appears at seven or more. Omitting a mouse from the contrast on the fixed representation changes the selected module in three of six cases. One arbitrary grouping of the mice gives a larger selected-gene difference than the true genotypes (0.41 versus 0.33 log2 CPM). The displayed genes themselves hold up well to binning. Keeping tied pseudotimes together retains 11/12 excitatory and 10/12 interneuron genes with equal interval weights, and 12/12 in both lineages when weighting by pseudotime width.
 
 **What holds.** The selected genes are a credible result at lineage level. Seven of the 12 are significantly lower per mouse: *Ptprd*, *Satb2*, *Cadm2*, *Nrg3*, *Ralyl*, *Dlg2* and *Dab1*. *Nrxn1* and *Mef2c*, both named in the text, are not (adjusted p = 0.14 and 0.15).
 
-This also answers the composition question. Two of the three KO mice have fewer postmitotic cells (43%, 61% and 28% against 51%, 60% and 58% in WT), and postmitotic cells score highest. When every mouse is given the same proportions of the four states, the KO-WT gap in the 12-gene score narrows from −0.35 to −0.22 log2 CPM, and each KO mouse still scores below each WT mouse, though narrowly. So the different mix of cells explains part of the gap, and a lower score remains when the mix is held fixed. Within any single state, at most one of the 12 genes is significant.
+Postmitotic cells score highest and their proportion varies across mice (43%, 61% and 28% in KO versus 51%, 60% and 58% in WT). Giving every mouse the mean of the six state mixtures narrows the KO–WT gap in the plotted 12-gene score from −1.344 to −0.937 standardized units (70% retained). All three KO mice still score below all three WT mice. This shows that the lower score persists at a common mixture in these six animals. Within individual states, at most one of the 12 genes passes the mouse-level FDR threshold. [Scores for each mouse](robustness_check/tables/mixture_scores.csv)
 
 **Do instead.**
 - Reword the sentence and the legend of Fig. 2e so that the 12 genes are described as the most divergent among the high-loading genes of the module, and title S3j as a 12-gene mean, not as module activity.
@@ -61,7 +61,7 @@ This also answers the composition question. Two of the three KO mice have fewer 
 - Name only genes that pass the per-mouse test.
 - Do not say "delay" on this evidence.
 
-**Why it is better.** The claim then matches what was selected and tested, and the reader can see how much of the difference is the mix of cells and how much is expression.
+This lets the reader compare the same score on the same scale before and after fixing the state proportions.
 
 **Suggested wording.** "Among the 50 highest-loading genes of the most genotype-divergent excitatory module, the 12 that diverged most between genotypes along pseudotime were predominantly lower in NM1 KO (Fig. 2e); seven were significantly lower in a per-mouse pseudobulk test, including *Ptprd*, *Cadm2*, *Dlg2*, *Satb2* and *Dab1*. An observed-count score for these 12 genes, which were selected in the same dataset, was lower in each KO mouse than in each WT mouse, and remained lower when every mouse was given the same proportions of states."
 
@@ -71,7 +71,7 @@ This also answers the composition question. Two of the three KO mice have fewer 
 
 The cells themselves are a recoverable group. *Slit3* and *Nrp1* are highest in them, and in each case there is a resolution between 0.15 and 0.3 at which one cluster holds 96 to 100% of them, although that resolution differs between fits and gives 5 to 10 clusters in total.
 
-This matters little for the lineage-wide score in point 2. It matters for anything that says where along maturation the genotypes diverge, because the trajectory is drawn through this cluster and the state proportions and within-state comparisons depend on it.
+This matters little for the lineage-wide score in point 2. It matters for anything that says where along maturation the genotypes diverge, because the trajectory is drawn through this cluster and the state proportions and within-state comparisons depend on it. The markers in S3g support the state labels. What independent evidence places the synaptogenic group before the postmitotic group and distinguishes maturation stage from neuronal subtype?
 
 **Do instead.** Either show that the four states hold across seeds at a resolution you choose, or describe the synaptogenic population as a marker-defined group and not as a stable cluster. Report the resolution, seed and software versions used for clustering.
 
@@ -81,11 +81,11 @@ This matters little for the lineage-wide score in point 2. It matters for anythi
 
 **The issue.** The astrocyte object in the Drive folder carries clusters only, with no pseudotime and no imputed expression, so Fig. 2i-k cannot be regenerated from it. Its Decipher run is dated 10 December, whereas the two neuronal objects date from March. Three further things need clarifying.
 
-- The text describes three astrocyte clusters (l. 250-253); the object and the configuration have four, the fourth labelled "Stressed" (902 cells).
+- Fig. 2i already labels the fourth group “Stressed” (902 cells in the object). The Results (lines 250–253) and the S3i marker panel describe three groups. Please say how many cells from each mouse entered each branch and how the stressed cells were handled.
 - The Methods (l. 829-834) say the most divergent module was chosen, while `ANALYSIS_NOTES.md` says module 3 was chosen partly for biological coherence.
 - The stored states are not regenerated exactly from the object's own graph and recorded settings, unlike the neuronal objects.
 
-**What the check shows.** I refitted the model three times. Each time, the most divergent module along the progenitor-to-synaptogenic axis is lower in every KO mouse than in any WT mouse, and it contains 5 or 6 of the 12 genes in Fig. 2k, with *Nrg1*, *Csmd1*, *Nkain2* and *Cadm2* present every time. So a related neuron-contact programme does come back. The refits use the same cells and mice, so this shows that the result does not hinge on one model fit; it is not a replication. At the level of individual genes, only *Ftl1* (higher in KO) is significant per mouse, whether the whole lineage or the cells of that branch are tested; none of the nine genes the text names as reduced is. These tests compare expression level. Whether a gene's course along pseudotime differs can only be tested with the original trajectory.
+**What the check shows.** I refitted the model three times. Each time, the most divergent module along the progenitor-to-synaptogenic axis is lower in every KO mouse than in any WT mouse, and it contains 5 or 6 of the 12 genes in Fig. 2k, with *Nrg1*, *Csmd1*, *Nkain2* and *Cadm2* present every time. So a related neuron-contact programme does come back. The refits use the same cells and mice, so this shows that the result does not hinge on one model fit; it is not a replication. At the level of individual genes, only *Ftl1* (higher in KO) is significant per mouse, whether the whole lineage or the cells of that branch are tested; none of the nine genes the text names as reduced is. These tests compare expression level. To verify the particular curves shown in the figure we need the original trajectory.
 
 **Do instead.** Send the fit behind the figure. If it shows the same pattern, state the result at module level and keep *Ftl1* as increased. Say how the fourth state was handled, and make the Methods match the notes on how module 3 was chosen.
 
@@ -100,7 +100,7 @@ This matters little for the lineage-wide score in point 2. It matters for anythi
 - Within each mouse, counts and pseudotime correlate negatively across the lineage (Spearman ρ from −0.59 to −0.34 in excitatory cells and −0.59 to −0.44 in interneurons). Differences between libraries alone cannot explain this pattern.
 - Within each mouse's excitatory postmitotic cells, the correlation is near zero (ρ from −0.10 to +0.07). Within its synaptogenic cells, the correlation is negative in all six mice (ρ from −0.70 to −0.27). That warrants caution when interpreting the order of cells within the synaptogenic state, whose cluster assignment also depends on the seed (point 3).
 
-Once the 12 genes are selected, the lineage-wide score for each mouse can be calculated from observed counts without using pseudotime. Selecting the genes used pseudotime, and the composition-adjusted score also depends on the state assignments. The interneuron module survives removing any one mouse, including ko4. Without ko4 the excitatory gap is −0.25 log2 CPM, and −0.21 after fixing the state mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
+Once the 12 genes are selected, the lineage-wide score for each mouse can be calculated from observed counts without using pseudotime. Selecting the genes used pseudotime, and the composition-adjusted score also depends on the state assignments. The interneuron module still ranks first when ko4 is omitted from the contrast on the fixed fit. On the separate state-weighted mean log-expression metric, the excitatory gap with ko4 omitted is −0.25 log2 CPM at the observed mixtures and −0.21 at the common mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
 
 **Do instead.**
 - Describe the model accurately in the Methods: a count model scaled by each cell's library size, fitted without a mouse covariate.
@@ -121,51 +121,51 @@ Separately, the notebook loads a fourth KO library (ko1, 14,605 cells) and drops
 
 **Why it is better.** This is the first thing a mouse-genetics reviewer checks, and a clear answer protects every in vivo figure.
 
-### 7. Figure 4: the neurite-length result depends on the test and on the unit
+### 7. Figure 4 and S4: reconcile neurite width and compare total length across days
 
-**The issue.** For Fig. 4c I reproduce Welch p = 0.0035, with means of 72.9 and 57.0 µm. The medians are 43.5 and 40.3 µm and a Mann-Whitney test gives p = 0.12, so the mean difference depends on the upper tail of a skewed distribution. All Figure 4 tests treat neurites or somata as replicates, and the source file carries no culture identifier, so a per-culture analysis cannot be done from it.
+Fig. S4h shows narrower KO neurites at DIV3, while Results lines 394–395 say width increased. Please reconcile the direction against the source values. At DIV3, KO neurite number, total length and endpoints are higher than WT. At DIV5, KO total length and endpoints are lower than WT. The plotted KO total length itself is higher at DIV5 than DIV3. These measurements come from separate fixed coverslips; they support a change relative to WT across days. Growth arrest in individual neurites was not measured.
 
-**Do instead.** Add culture ID to the source data. Analyse per culture (culture means, or a mixed model with culture as a random effect) and show culture means over the individual points. Log-transform neurite length. For MitoTracker, add or cite a depolarisation control (FCCP) or a live TMRM measurement, since the probe was read after fixation.
+For S4h–p, identify the independent preparations, link the coverslips and images to them, and show culture-level estimates for the same outcome at each age. A genotype-by-day contrast for total length would directly test the change relative to WT. For Fig. 4c the pooled WT and KO means are 72.9 and 57.0 µm (Welch p = 0.0035), and the medians are 43.5 and 40.3 µm (rank test p = 0.12). Those tests answer different questions. Culture-level estimates address the experimental unit in both experiments.
 
-**Why it is better.** If the MitoTracker effect holds per culture, it becomes much harder to dispute. If neurite length does not, the DIV3/DIV5 time course can carry the morphology claim instead.
+MitoTracker was loaded into live cultures before fixation. Report the lower potential-sensitive signal in neurites and somata and the TOM20 puncta density per unit length. Interpreting this as a change in mitochondrial transport or as the cause of altered outgrowth requires a separate measurement.
 
-### 8. Figure 5: the data show a genotype effect on locomotion, not a male-specific one
+### 8. Figure 5: distinguish the observed male difference from evidence for sex dependence
 
-**The issue.** Total distance showed a genotype effect (p = 0.040). The genotype-by-sex interaction (p = 0.19) gives insufficient evidence that the effect differs between males and females. Centre entries and centre distance have no genotype main effect (p = 0.11 and 0.45).
+**The issue.** Total distance showed a genotype effect (p = 0.040). The within-male comparison also supports lower distance in KO (p = 0.0051). The genotype-by-sex interaction (p = 0.19) gives insufficient evidence that the effect differs between males and females. Centre entries and centre distance have no genotype main effect (p = 0.11 and 0.45).
 
-**Do instead.** Report "reduced locomotion in KO mice, numerically larger in males" and drop "the principal behavioural phenotype of male NM1 KO mice" (l. 438-439). If a second cohort or another locomotor measure exists, add it.
+Report the lower total distance in the male comparison alongside the overall genotype effect and the interaction. In Fig. 5f, all seven genes named at lines 430–432 have lower estimates in both neuronal classes. Only *Pbx3*, *Atxn1* and *Astn1* have adjusted-significance stars in both.
 
-**Why it is better.** The claim then matches the test, and a reviewer has nothing to remove.
+The P0 cortical profiles and adult open-field measurements come from separate animals. They support correspondence across cohorts. An individual-level association between expression and behaviour was not measured.
 
-### 9. Figure 3: proteins are discussed individually but tested only as a pattern
+### 9. Figure 3: identify the tests behind the protein-level claims
 
-**The issue.** With three samples per genotype and thousands of proteins, PLS-DA is expected to separate the groups whatever the data, and VIP > 1 is a ranking, not a significance threshold. No per-protein test is reported, most highlighted changes are small on the colour scale, and no multiple-testing correction is stated for the phosphosites.
+Fig. 3 uses PLS-DA/VIP to prioritise proteins and marks adjusted RNA significance in the heatmaps. Fig. 6c also marks nominal protein significance for GLOD4 and RAP1GAP2. Which test produced those protein p values, which detected proteins were tested, and do those results apply to the proteins highlighted in Fig. 3?
 
-**Do instead.** Run limma (or an equivalent moderated test) per protein and per phosphosite with FDR, normalise phosphosites to protein abundance in the model, and mark which named proteins pass. Keep the PLS-DA as an overview only.
+Please provide the per-animal abundances, effect estimates, tests and multiple-testing adjustments for proteins and phosphosites. For phosphosites, specify how corresponding protein abundance was taken into account. Flag the named examples with statistical support. If a proteome-wide comparison is still needed, a moderated per-protein analysis would suit the three samples per genotype.
 
 **Why it is better.** The OXPHOS and presynaptic conclusions then rest on named, tested proteins.
 
 ### 10. The mitochondrial story needs one consistent statement
 
-**The issue.** The text speaks of "repression" of mitochondrial programmes, but in P0 excitatory neurons OXPHOS transcripts are increased while the proteins are reduced, and the whole-brain upstream-regulator analysis predicts NFE2L2 and ESRRG activation.
+Fig. 3g compares whole-cortex protein abundance with cell-type pseudobulk RNA. Of the five named OXPHOS examples, NDUFB5, UQCRFS1 and COX6B1 have adjusted-significance stars in the excitatory RNA column. ATP5MK and ATP5ME have upward RNA estimates without stars.
 
 The single-cell data point the same way at mouse level. In all three lineages most significant changes are increases in KO, and 55 to 60 of the 76 ribosomal-protein genes tested are significantly higher, as are OXPHOS and mitochondrial genes such as *Atp5g2*, *Ndufb8* and *Uqcc3*. A uniform rise in ribosomal transcripts can also come from ambient RNA or library quality, so this is worth one check against the P0 whole-brain bulk RNA-seq before it is used. It is optional, and not needed to revise Figure 2.
 
-**Do instead.** State it as found: promoter accessibility and expression fall in MEFs; in cortex, protein falls while mRNA rises. Offer post-transcriptional loss with transcriptional compensation as the hypothesis, and name the experiment that would test it (complex assembly or turnover).
+Report the opposite estimates for the selected subunits at their measured tissue resolutions. The authors already offer compensation as one possible explanation. Demonstrating compensation within neurons would require RNA and protein measurements in comparable cells.
 
 **Why it is better.** The discrepancy becomes a finding with a next step instead of an inconsistency.
 
-### 11. Figure 6 shows membership, not enrichment
+### 11. Figure 6: distinguish enrichment in the human community from overlap with mouse changes
 
-**The issue.** Fig. 6c shows eleven of the 224 Community 114 genes as changed in mouse, with no test of whether that exceeds expectation. A *MYO1C* eQTL also covers all isoforms, not NM1 specifically.
+Fig. 6b tests GO enrichment in the human MYO1C-containing community against the network gene background. Fig. 6c shows 11 mouse orthologues, each starred in excitatory neurons. Please state how these 11 were selected and how many community orthologues were eligible for the mouse analysis.
 
-**Do instead.** Test the overlap against the set of expressed orthologues (hypergeometric or permutation) and report it whatever the outcome. Say explicitly that the human data concern the gene, not the isoform.
-
-**Why it is better.** It either gives the figure a result or lets it be presented honestly as context.
+Some human community members respond to NM1 loss in mouse. That descriptive observation is supported. If the claim is that the overlap exceeds expectation, test it against the expressed orthologues eligible for differential testing and report the result. The gene-level human eQTL does not identify an NM1-specific isoform effect.
 
 ### 12. Title and framing
 
-"Couples" and "chromatin-level coordinator" assert a mechanism in neurons. The chromatin data are from fibroblasts and the neuronal data are associations. "NM1 loss alters..." or "NM1 is required for..." is defensible with the current evidence; "couples" would need chromatin data from neurons or a rescue.
+Fig. 6d is explicitly a proposed model, and Discussion lines 568–569 already say that a causal link between mitochondrial dysfunction and the neurite phenotype remains to be tested. I would keep that model. The title and abstract present neuronal chromatin coordination more strongly. The perturbation supports NM1 dependence of measured phenotypes, while the accessibility measurements come from fibroblasts. A conventional NM1 rescue could establish specificity; tracing the proposed connection would require a test that distinguishes chromatin-mediated coupling from other NM1 functions.
+
+In Fig. 1k, report the observed result directly: no tested TF family showed significant motif enrichment in promoter-loss peaks. Lines 166–169 can retain B-WICH as a hypothesis. The motif result alone does not identify a TF-independent mechanism.
 
 ## Repository and Methods
 
@@ -175,9 +175,9 @@ The single-cell data point the same way at mouse level. In all three lineages mo
 - **Module selection.** Describe the rule as implemented: the largest absolute difference in mean activity, in either direction. The rule depends on how each module is scaled: with a different NMF initialisation the same interneuron module is found but ranks third. Ranking on the standardised difference of per-mouse mean activity would remove that dependence. Give a reason for the number of components per lineage (5, 8, 6).
 - **Gene ranking.** Describe it as implemented: the 50 highest-loading genes, re-ranked by the area between the WT and KO curves over 25 equal-width pseudotime bins. In the excitatory lineage 26% of cells sit at the maximum pseudotime and fall outside the last bin; the gene list is the same when they are included, but the Methods should say which was done.
 - **Supp. Fig. S3j-l.** The repository has no code for the per-replicate curves of the 12-gene mean z-score that this legend describes; its module plot draws one median per genotype. Add the code, and say in the legend which values are plotted.
-- **GO panels.** The terms named in the text for Fig. 2d and 2g are returned by the script. They come from 30 of the module's high-loading genes against the variable-gene background, so they describe what the module is, not what NM1 loss does; say so in the Results.
-- **Clustering.** Give the Leiden resolution, seed and software versions per lineage. The text says 0.1 throughout; the configuration and the astrocyte object use 0.15.
-- **Fig. 2b.** A Wilcoxon test on three against three cannot go below p = 0.1. Report the per-mouse fractions and say the design cannot detect modest shifts, instead of "did not differ significantly".
+- **GO panels.** For Fig. 2d/g/j the input is the 30 genes with greatest absolute genotype divergence among the selected module’s 50 highest-loading genes, using the tested variable genes as background. Describe the terms as enrichment in that selected list. This ranking does not estimate a pathway-wide direction.
+- **Clustering.** Give the Leiden resolution, seed and software versions per lineage. The text says 0.1 throughout; the configuration and the astrocyte object use 0.15. Harmony was used upstream for annotation and selection of lineage cells. The downstream depth checks do not evaluate the effect of Harmony on those assignments.
+- **Fig. 2b and S3f.** S3f already shows each mouse’s broad cell-type fractions. Refer to that panel and give KO–WT differences in percentage points. With three mice per genotype the minimum two-sided exact rank-sum p is 0.10. These broad fractions are distinct from the trajectory-state proportions.
 - **Trajectory wording.** Pseudotime here is position along a hand-ordered path between clusters at a single age. "Along the inferred state order" is accurate; "maturation rate" is not.
 - **Environment.** The README calls the environment reconstructed. Export the original `vf_env3` lock and commit it.
 
@@ -199,7 +199,7 @@ The single-cell data point the same way at mouse level. In all three lineages mo
 3. What *Gm8797* and *AC149090.1* are, and why they are removed before NMF.
 4. The sample key: which library is KO3.
 5. The integrated object and the trained Decipher models for the three lineages, so that the pipeline can be run from start to finish and the Figure 2 source tables committed.
-6. The Figure 4 source file with a culture ID column.
+6. Culture and preparation IDs for Fig. 4, plus the measurements underlying the S4h–p time course and the labels for S4h.
 7. If you want to use the ribosomal-protein result, the P0 whole-brain DESeq2 table.
 
-Items 1 and 2 decide wording in the paper; the others are for the Methods and source data. The per-mouse tables and figures in `review/robustness_check/` can serve as drafts for the Figure 2 supplement.
+The original astrocyte fit, animal provenance and neurite source measurements determine how specifically the corresponding results can be described. The existing per-mouse tables can serve as Figure 2 source data.

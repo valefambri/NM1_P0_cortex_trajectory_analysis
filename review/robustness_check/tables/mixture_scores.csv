@@ -1,0 +1,13 @@
+lineage,mouse,condition,observed_mixture,common_mixture
+excitatory,wt1,WT,0.902427,0.920015
+excitatory,wt2,WT,0.351018,-0.072011
+excitatory,wt4,WT,0.762831,0.478401
+excitatory,ko2,NM1 KO,-0.340864,-0.150074
+excitatory,ko3,NM1 KO,-0.322408,-0.870590
+excitatory,ko4,NM1 KO,-1.353002,-0.463360
+interneuron,wt1,WT,0.986221,0.728198
+interneuron,wt2,WT,0.494582,0.224076
+interneuron,wt4,WT,0.590326,0.506055
+interneuron,ko2,NM1 KO,-0.357693,-0.080341
+interneuron,ko3,NM1 KO,-0.580584,-0.531696
+interneuron,ko4,NM1 KO,-1.132855,-0.772494

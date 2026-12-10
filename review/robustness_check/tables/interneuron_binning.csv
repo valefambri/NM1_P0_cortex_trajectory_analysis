@@ -1,5 +1,6 @@
 binning,top12_overlap_fig
-equal-count (25 quantile bins),8
+tie-safe quantiles (equal weights),10
+tie-safe quantiles (time-width weights),12
 equal-width bins=25 legacy=True,12
 equal-width bins=25 legacy=False,12
 equal-width bins=10 legacy=False,11
