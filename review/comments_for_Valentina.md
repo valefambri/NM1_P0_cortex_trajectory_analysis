@@ -91,21 +91,20 @@ This matters little for the lineage-wide score in point 2. It matters for anythi
 
 **Why it is better.** The astrocyte paragraph then rests on something that survives refitting, and is not exposed on nine individual genes.
 
-### 5. Pseudotime correlates with counts per cell, mostly because the states differ
+### 5. Counts per cell and pseudotime correlate differently across excitatory states
 
 **The issue.** Pseudotime correlates with total counts per cell at −0.57 in excitatory cells and −0.50 in interneurons. A reviewer seeing that will ask whether sequencing depth, and not maturation, orders the cells. Decipher's count model scales expected expression by each cell's library size, but the fit has no mouse term, and library ko4, which appears to be your KO3, has the highest median depth in every lineage (1.7 to 2.5 times the others in excitatory cells). Microglia are included in every fit as a "negative control", but no reported result uses them.
 
 **What the check shows.** I looked at whether the relationship persists within mice and within annotated states.
 
-- It is present within every mouse (−0.34 to −0.59 in excitatory cells, −0.44 to −0.59 in interneurons), so it does not come from differences between libraries.
-- It is mostly a difference between states. In both lineages progenitors carry about three times the counts of postmitotic neurons, and within a state the correlation is weak: −0.13 to −0.24 in the three interneuron states, and +0.25, −0.03 and −0.26 in excitatory migrating, postmitotic and progenitor cells.
-- The exception is the excitatory synaptogenic state (−0.56), the same state that depends on the clustering seed (point 3).
+- Within each mouse, counts and pseudotime correlate negatively across the lineage (Spearman ρ from −0.59 to −0.34 in excitatory cells and −0.59 to −0.44 in interneurons). Differences between libraries alone cannot explain this pattern.
+- Within each mouse's excitatory postmitotic cells, the correlation is near zero (ρ from −0.10 to +0.07). Within its synaptogenic cells, the correlation is negative in all six mice (ρ from −0.70 to −0.27). That warrants caution when interpreting the order of cells within the synaptogenic state, whose cluster assignment also depends on the seed (point 3).
 
-So the pooled correlation mainly says that earlier states have more counts per cell than later ones, in every animal. The per-mouse tests in points 1 and 2 use raw counts and no pseudotime, so they are not affected either way. The interneuron module survives removing any one mouse, including ko4. Without ko4 the excitatory gap is −0.25 log2 CPM, and −0.21 after fixing the state mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
+Once the 12 genes are selected, the lineage-wide score for each mouse can be calculated from observed counts without using pseudotime. Selecting the genes used pseudotime, and the composition-adjusted score also depends on the state assignments. The interneuron module survives removing any one mouse, including ko4. Without ko4 the excitatory gap is −0.25 log2 CPM, and −0.21 after fixing the state mixture. Refitting without microglia gives the same pattern for interneurons and astrocytes.
 
 **Do instead.**
 - Describe the model accurately in the Methods: a count model scaled by each cell's library size, fitted without a mouse covariate.
-- Show the pseudotime-to-counts relationship within mice and within states in the supplement; the table is in `review/robustness_check/tables/depth_pseudotime_within_groups.csv`.
+- Show the counts–pseudotime correlations for each mouse, both across the lineage and within each state, in the supplement. The values are in `review/robustness_check/tables/depth_pseudotime_within_groups.csv`.
 - Mark KO3 in every per-mouse plot.
 - Phrase results as differences "along the inferred state order", and avoid statements about timing inside the synaptogenic state.
 - Either use the microglia in an explicit control comparison or drop the "negative control" wording.

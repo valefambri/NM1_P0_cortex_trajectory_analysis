@@ -117,13 +117,13 @@ This matters for the argument of the paper. The manuscript already reports highe
 
 The two most significant genes in every lineage are *Gm8797* (about 20-fold higher in KO) and *AC149090.1* (about 3-fold). These are the two genes the configuration file removes before NMF. The Methods do not mention the exclusion or the reason.
 
-## Pseudotime correlates with counts per cell, mostly because the states differ
+## Counts per cell and pseudotime correlate differently across excitatory states
 
 Pseudotime correlates with counts per cell at −0.57 in excitatory cells and −0.50 in interneurons, at −0.48 to −0.55 in the four interneuron refits, and at −0.39 to −0.48 along the astrocyte synaptogenic axis in its refits. Decipher's count model scales expected expression by each cell's library size, and the encoder that places cells receives log-transformed raw counts; the fit has no mouse covariate.
 
-The correlation is present within every mouse (−0.34 to −0.59 in excitatory cells, weakest in ko4; −0.44 to −0.59 in interneurons), so it does not come from differences between libraries. Within a state it is weak: −0.13 to −0.24 in the three interneuron states, and +0.25, −0.03 and −0.26 in excitatory migrating, postmitotic and progenitor cells. Progenitors carry about three times the counts of postmitotic neurons in both lineages (medians 6,193 against 1,967, and 6,782 against 2,326). The pooled correlation therefore mainly reflects earlier states having more counts per cell than later ones. The exception is the excitatory synaptogenic state (−0.56), which is also the seed-dependent one.
+Across each lineage, the correlation is negative within every mouse (excitatory ρ from −0.59 to −0.34, interneuron ρ from −0.59 to −0.44). Differences between libraries alone cannot explain this pattern. Median counts are higher in progenitors than in postmitotic cells in both lineages (6,193 versus 1,967 in excitatory cells and 6,782 versus 2,326 in interneurons). Within each mouse, excitatory postmitotic cells show little correlation (ρ from −0.10 to +0.07), while synaptogenic cells show a negative correlation in all six mice (ρ from −0.70 to −0.27). The latter observation and the sensitivity of that cluster to the seed both warrant caution when interpreting cell order within it.
 
-This does not affect the mouse-level tests above, which use raw counts and no pseudotime. I did not decompose the correlation in the astrocyte refits.
+The observed-count lineage score can be computed for each mouse without pseudotime once the 12 genes are fixed. Their selection used pseudotime, and the fixed-mixture comparison also uses the inferred state assignments. I did not decompose the correlation in the astrocyte refits.
 
 ## What to add, and where
 
