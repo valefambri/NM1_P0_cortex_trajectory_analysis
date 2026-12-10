@@ -140,7 +140,6 @@ def main() -> None:
             condition_key=project["condition_key"],
             wt_label=project["wt_label"],
             ko_label=project["ko_label"],
-            legacy_binning=bool(analysis["legacy_auc_binning"]),
         )
         module_differences.to_csv(branch_dir / "nmf_module_condition_differences.csv", index=False)
 
@@ -154,6 +153,7 @@ def main() -> None:
             bins=int(analysis["auc_bins"]),
             wt_label=project["wt_label"],
             ko_label=project["ko_label"],
+            legacy_binning=bool(analysis["legacy_auc_binning"]),
         )
         ranking.to_csv(branch_dir / "selected_module_top50_delta_auc.csv", index=False)
         top_30 = ranking.head(int(analysis["go_top_genes"]))
