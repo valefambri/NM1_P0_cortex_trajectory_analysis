@@ -1,0 +1,121 @@
+project:
+  input_h5ad: data/all_no_ko1_integrated_annotated.h5ad
+  checkpoint_dir: data/checkpoints
+  output_dir: results
+  celltype_key: ann_broad
+  sample_key: batch
+  condition_key: condition
+  counts_layer: counts
+  marker_layer: l1p
+  wt_label: WT
+  ko_label: NM1 KO
+
+seeds:
+  numpy: 42
+  torch: 0
+  decipher: 0
+  leiden: 0
+  nmf: 42
+
+analysis:
+  # Preserve the exact bin assignment used in the source notebook. A cell at
+  # the maximum pseudotime falls outside the final delta-AUC bin.
+  legacy_auc_binning: true
+  min_gene_cells: 50
+  nmf_hvgs: 2000
+  nmf_init: nndsvd
+  nmf_max_iter: 500
+  module_top_loaded: 50
+  go_top_genes: 30
+  figure_top_genes: 12
+  auc_bins: 25
+  curve_bins: 25
+  min_cells_per_score: 50
+  target_sum: 10000
+
+lineages:
+  astrocyte:
+    training_device: default
+    checkpoint: astrocyte_decipher.h5ad
+    include_celltypes: [Astrocytes, Cycling glia, Microglia]
+    control_celltype: Microglia
+    leiden_resolution: 0.15
+    state_labels:
+      "1": Progenitor
+      "2": Synaptogenic
+      "0": Homeostatic
+      "3": Stressed
+      "4": Microglia
+    annotation_markers:
+      Progenitor: [H2afz, Hmgb2, Top2a]
+      Synaptogenic: [Sparcl1, Ptn, Grm5]
+      Homeostatic: [Csmd1, Sparc, Nrg1]
+    composition_states: ["1", "2", "0", "3"]
+    trajectories:
+      synaptogenic:
+        trajectory_name: path_1_to_2
+        clusters: ["1", "2"]
+        n_components: 5
+        selected_module: 3
+        min_fraction_nonzero_after_imputation: null
+        exclude_genes: [Gm8797, Gm29260, AC149090.1]
+      homeostatic:
+        trajectory_name: path_1_to_0
+        clusters: ["1", "0"]
+        n_components: 5
+        selected_module: 3
+        min_fraction_nonzero_after_imputation: 0.25
+        exclude_genes: [Gm8797, AC149090.1]
+
+  excitatory:
+    training_device: cuda
+    checkpoint: excitatory_decipher.h5ad
+    include_celltypes: [Excitatory neurons, Intermediate progenitors, Microglia]
+    control_celltype: Microglia
+    leiden_resolution: 0.10
+    state_labels:
+      "3": Progenitor
+      "1": Migrating
+      "2": Synaptogenic
+      "0": Postmitotic
+      "4": Microglia
+    annotation_markers:
+      Progenitor: [Hmgn2, Eomes]
+      Migrating: [Sox11, Sox4]
+      Synaptogenic: [Slit3, Nrp1]
+      Postmitotic: [Ptprd, Dlg2, Celf2]
+    composition_states: ["3", "1", "2", "0"]
+    trajectories:
+      selected_path:
+        trajectory_name: selected_path
+        clusters: ["3", "1", "2", "0"]
+        n_components: 8
+        selected_module: 6
+        min_fraction_nonzero_after_imputation: 0.25
+        exclude_genes: [Gm8797, AC149090.1]
+
+  interneuron:
+    training_device: cuda
+    checkpoint: interneuron_decipher.h5ad
+    include_celltypes: [Cortical interneurons, Interneuron progenitors, Microglia]
+    control_celltype: Microglia
+    leiden_resolution: 0.10
+    state_labels:
+      "2": Progenitor
+      "1": Migrating
+      "0": Postmitotic
+      "3": Microglia
+    annotation_markers:
+      Progenitor: [Hmgb2, H2afz]
+      Migrating: [Meis2, Pbx1, Nav3]
+      Postmitotic: [Erbb4, Grip1, Nrg3]
+    composition_states: ["2", "1", "0"]
+    trajectories:
+      selected_path:
+        trajectory_name: selected_path
+        clusters: ["2", "1", "0"]
+        n_components: 6
+        selected_module: 5
+        min_fraction_nonzero_after_imputation: 0.25
+        exclude_genes: [Gm8797, AC149090.1]
+

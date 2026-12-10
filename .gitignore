@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large or generated analysis files
+data/*.h5
+data/*.h5ad
+data/*.loom
+data/*.mtx
+data/*.gz
+results/*
+!results/.gitkeep
+

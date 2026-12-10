@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nm1-trajectory"
+version = "0.1.0"
+description = "DECIPHER and NMF analysis of NM1 P0 cortex single-cell RNA-seq"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "anndata==0.11.4",
+  "h5py==3.14.0",
+  "leidenalg==0.10.2",
+  "matplotlib==3.10.3",
+  "numpy==2.1.3",
+  "pandas==2.2.3",
+  "python-igraph==0.11.8",
+  "PyYAML==6.0.2",
+  "scanpy==1.11.3",
+  "scdecipher==0.1.2",
+  "scikit-learn==1.6.1",
+  "scipy==1.15.3",
+  "seaborn==0.13.2",
+  "torch==2.7.1",
+  "tqdm==4.67.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.1", "ruff==0.12.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
