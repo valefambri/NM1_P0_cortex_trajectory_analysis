@@ -126,8 +126,6 @@ table. Inspect the marker table before accepting the configured biological state
 map. Cluster numbers are properties of a fitted model and should not be assumed
 to transfer to a newly trained model without marker validation.
 
-The generated checkpoint is a downstream intermediate and is not distributed
-with the repository.
 
 ### 3. Run the manuscript analyses
 
