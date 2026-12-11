@@ -2,16 +2,17 @@
 
 The raw and processed AnnData objects are not version-controlled.
 
-Expected files:
+Place the six broad-annotated library objects in `libraries/` and match their
+filenames to the sample manifest in
+`notebooks/00_harmony_integration_and_cell_proportions.ipynb`.
+
+The integration notebook generates:
 
 ```text
 nm1_p0_cortex_integrated_annotated.h5ad
-checkpoints/
-  astrocyte_decipher.h5ad
-  excitatory_decipher.h5ad
-  interneuron_decipher.h5ad
 ```
 
-The checkpoint must retain exactly the same genes used to train DECIPHER. Never
-remove genes from a trained checkpoint before calling DECIPHER imputation.
+The downstream fitting script generates lineage-specific DECIPHER checkpoints
+under `checkpoints/`; these are analysis intermediates rather than integration
+inputs.
 
