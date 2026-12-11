@@ -142,11 +142,8 @@ The effective stochastic parameters match the source notebook:
 - NMF seed: 42
 - NumPy/PyTorch seeds internal to DECIPHER: 0
 
-For exact manuscript-result reproduction, use the same fixed checkpoint and the
-exact `vf_env3` package lock. Separate neural
-network fits can differ slightly across hardware or library builds even with the
-same seed; therefore the checkpoint, configuration file and session-information
-output together define a complete analysis run.
+Separate neural network fits can differ slightly across hardware or library builds even with the
+same seed.
 
 The repository preserves the notebook's original delta-AUC bin assignment,
 including its treatment of cells at the exact maximum pseudotime. This is marked
