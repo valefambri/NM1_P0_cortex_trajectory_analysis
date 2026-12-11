@@ -77,7 +77,7 @@ This is the input expected by the downstream DECIPHER/NMF scripts.
  
 ## Data availability
 
-Raw single-cell RNA-seq data and processed gene–cell count matrices, feature files and barcode files for all six biological replicates are available through the NCBI Gene Expression Omnibus under accession [GSE358651](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE358651). Large sequencing and AnnData files are not distributed through this GitHub repository.
+Raw single-cell RNA-seq data and processed gene–cell count matrices, feature files and barcode files for all six biological replicates are available through the NCBI Gene Expression Omnibus under accession [GSE358651](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE358651).
 
 ## Installation
 
