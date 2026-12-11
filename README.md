@@ -104,10 +104,6 @@ table. Inspect the marker table before accepting the configured biological state
 map. Cluster numbers are properties of a fitted model and should not be assumed
 to transfer to a newly trained model without marker validation.
 
-If the manuscript ExN and CIN checkpoints are already available, they do not
-need to be retrained. Place them in `data/checkpoints/` using the filenames
-specified in the configuration file.
-
 ### 2. Run the manuscript analyses
 
 ```bash
