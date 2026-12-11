@@ -45,7 +45,7 @@ number stored in the AnnData object.
 Place the integrated AnnData file at:
 
 ```text
-data/all_no_ko1_integrated_annotated.h5ad
+data/nm1_p0_cortex_integrated_annotated.h5ad
 ```
 
 The object must contain:

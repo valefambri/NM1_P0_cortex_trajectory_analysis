@@ -1,5 +1,5 @@
 project:
-  input_h5ad: data/all_no_ko1_integrated_annotated.h5ad
+  input_h5ad: data/nm1_p0_cortex_integrated_annotated.h5ad
   checkpoint_dir: data/checkpoints
   output_dir: results
   celltype_key: ann_broad

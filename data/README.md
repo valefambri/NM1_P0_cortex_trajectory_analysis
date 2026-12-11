@@ -5,7 +5,7 @@ The raw and processed AnnData objects are not version-controlled.
 Expected files:
 
 ```text
-all_no_ko1_integrated_annotated.h5ad
+nm1_p0_cortex_integrated_annotated.h5ad
 checkpoints/
   astrocyte_decipher.h5ad
   excitatory_decipher.h5ad
